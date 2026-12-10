@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>CONNECTS admin</title>
+  <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+  <!-- Login / first-time setup -->
+  <main id="authScreen" class="auth" hidden>
+    <form id="authForm" class="auth__card" novalidate>
+      <p class="brand"><span class="brand__dots" aria-hidden="true"></span>CONNECTS admin</p>
+      <h1 id="authTitle">Log in</h1>
+      <p id="authIntro" class="muted"></p>
+      <div class="field" id="authCodeField" hidden>
+        <label for="authCode">Setup code</label>
+        <input id="authCode" autocomplete="off" spellcheck="false">
+        <p class="hint">Find it in the file <code>storage/setup-code.txt</code> on the server (via FTP or your host's file manager).</p>
+      </div>
+      <div class="field">
+        <label for="authUser">Username</label>
+        <input id="authUser" name="username" autocomplete="username" required>
+      </div>
+      <div class="field">
+        <label for="authPass">Password</label>
+        <input id="authPass" name="password" type="password" autocomplete="current-password" required>
+      </div>
+      <div class="field" id="authConfirmField" hidden>
+        <label for="authConfirm">Repeat password</label>
+        <input id="authConfirm" type="password" autocomplete="new-password">
+      </div>
+      <p id="authError" class="error" role="alert"></p>
+      <button class="btn btn--primary btn--block" id="authSubmit">Log in</button>
+      <p class="muted small"><a href="../index.html">Back to the platform</a></p>
+    </form>
+  </main>
+
+  <!-- Editor -->
+  <div id="editorScreen" class="editor" hidden>
+    <header class="topbar">
+      <a class="brand" href="../index.html" target="_blank" rel="noopener" title="Open the public platform">
+        <span class="brand__dots" aria-hidden="true"></span>CONNECTS <span class="brand__sub">admin</span>
+      </a>
+      <span class="status" id="saveStatus" aria-live="polite">All changes published</span>
+      <div class="topbar__actions">
+        <button class="btn" id="previewBtn" title="See your unsaved changes on the platform">Preview</button>
+        <button class="btn btn--primary" id="saveBtn" disabled>Publish changes</button>
+        <details class="menu">
+          <summary class="btn btn--ghost" id="userMenuBtn">Account</summary>
+          <div class="menu__panel">
+            <p class="muted small">Logged in as <strong id="userName"></strong></p>
+            <button class="menu__item" data-goto="admins">Change password</button>
+            <button class="menu__item" id="logoutBtn">Log out</button>
+          </div>
+        </details>
+      </div>
+    </header>
+
+    <nav class="sidenav" aria-label="Sections">
+      <button data-tab="maps">Mind maps</button>
+      <button data-tab="roles">Opening question &amp; roles</button>
+      <button data-tab="bot">Chatbot</button>
+      <button data-tab="categories">Quick links &amp; colours</button>
+      <button data-tab="files">Documents</button>
+      <button data-tab="admins">Admins</button>
+      <button data-tab="history">History</button>
+    </nav>
+
+    <main id="main" class="main" tabindex="-1"></main>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="admin.js"></script>
+</body>
+</html>

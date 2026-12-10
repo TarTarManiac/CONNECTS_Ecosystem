@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CONNECTS ecosystem · demo</title>
+  <meta name="description" content="CONNECTS brings higher education and society together on real challenges. One map shows every stakeholder group, role and step: who, what, when, why and how.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 40 40%22%3E%3Ccircle cx=%2210%22 cy=%2228%22 r=%225%22 fill=%22%232ec4b6%22/%3E%3Ccircle cx=%2220%22 cy=%2210%22 r=%226%22 fill=%22%23ff7a85%22/%3E%3Ccircle cx=%2231%22 cy=%2225%22 r=%224%22 fill=%22%23ffb347%22/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="kiosk/kiosk.css">
+</head>
+<body>
+  <a class="skip-link" href="#listToggle">Skip to the list view of the map</a>
+
+  <!-- ============ Top bar ============ -->
+  <header class="topbar">
+    <a class="brand" href="./" aria-label="CONNECTS ecosystem, home">
+      <svg class="brand__mark" viewBox="0 0 40 40" aria-hidden="true">
+        <line x1="10" y1="28" x2="20" y2="10"/><line x1="20" y1="10" x2="31" y2="25"/><line x1="10" y1="28" x2="31" y2="25"/>
+        <circle cx="10" cy="28" r="4.5"/><circle cx="20" cy="10" r="5.5"/><circle cx="31" cy="25" r="3.8"/>
+      </svg>
+      <span class="brand__text">CONNECTS</span>
+    </a>
+
+    <div class="search" id="search" role="search">
+      <svg class="search__icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg>
+      <input id="searchInput" type="search" autocomplete="off" spellcheck="false"
+             placeholder="Search roles, processes, resources…  ( / )"
+             aria-label="Search the ecosystem" aria-controls="searchResults" aria-expanded="false" role="combobox" aria-autocomplete="list">
+      <button class="search__filter" id="filterButton" aria-expanded="false" aria-controls="filterPanel" title="Filters">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M7 12h10M10 18h4"/></svg><span class="visually-hidden">Filters</span><span class="dot-badge" id="filterBadge" hidden></span>
+      </button>
+      <button class="search__guide link-button" id="guideButton">Guide me</button>
+      <div class="search__results" id="searchResults" role="listbox" hidden></div>
+      <div class="filter-panel" id="filterPanel" hidden></div>
+    </div>
+
+    <div class="topbar__switches">
+      <button class="top-btn" id="pathsButton" aria-haspopup="menu" title="Goal paths: guided presentations for a goal">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19a2 2 0 1 0 0-4 2 2 0 0 0 0 4zM19 9a2 2 0 1 0 0-4 2 2 0 0 0 0 4zM7 17h7a3 3 0 0 0 0-6h-4a3 3 0 0 1 0-6h7"/></svg><span>Goal paths</span>
+      </button>
+      <button class="top-btn top-btn--icon" id="helpButton" title="Tour: every way to find things">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zM9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.7.3-1 .9-1 1.7M12 17h.01"/></svg><span class="visually-hidden">Take the tour</span>
+      </button>
+      <div class="seg" role="group" aria-label="Which content to show">
+        <button class="seg__btn" data-overlay="official" aria-pressed="true">Official</button>
+        <button class="seg__btn" data-overlay="community" aria-pressed="false">+ Community</button>
+      </div>
+      <div class="seg" role="group" aria-label="Personal highlighting" id="forYouSwitch" hidden>
+        <button class="seg__btn" data-foryou="1" aria-pressed="true">For you</button>
+        <button class="seg__btn" data-foryou="0" aria-pressed="false">Everything</button>
+      </div>
+      <button class="edit-toggle" id="editToggle" aria-pressed="false" hidden>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16zM13 7l4 4"/></svg><span>Edit mode</span>
+      </button>
+    </div>
+
+    <div class="bubble-wrap">
+      <button class="bubble" id="bubble" aria-haspopup="dialog" aria-expanded="false">
+        <span class="bubble__glow" aria-hidden="true"></span>
+        <span class="bubble__label" id="bubbleLabel">Make CONNECTS yours</span>
+        <span class="bubble__avatar" id="bubbleAvatar" hidden></span>
+        <span class="bubble__badge" id="bubbleBadge" hidden></span>
+      </button>
+      <section class="profile-card" id="profileCard" role="dialog" aria-modal="false" aria-labelledby="cardTitle" hidden></section>
+    </div>
+  </header>
+
+  <!-- ============ Left: quick navigation ============ -->
+  <aside class="leftpanel" id="leftPanel" aria-label="Quick navigation">
+    <div class="leftpanel__head">
+      <h2 class="panel-label">Quick links</h2>
+      <button class="icon-button" id="leftCollapse" aria-expanded="true" title="Collapse panel">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg><span class="visually-hidden">Collapse quick links</span>
+      </button>
+    </div>
+    <div class="leftpanel__body" id="leftBody"></div>
+  </aside>
+
+  <!-- ============ Centre: the map ============ -->
+  <main class="stage" id="stage">
+    <h1 class="visually-hidden">CONNECTS ecosystem map</h1>
+    <canvas id="map" class="map" tabindex="0" role="application"
+            aria-label="Ecosystem map. Use Tab to move between items by relevance, arrow keys to follow relationships, Enter to open."></canvas>
+    <nav class="where" id="where" aria-label="Where you are"></nav>
+    <div class="gauge" id="gauge" role="group" aria-label="How much detail to show"></div>
+    <nav class="crumbs" id="crumbs" aria-label="Recently visited"></nav>
+    <div class="planetbar" id="planetBar" role="region" aria-label="This planet" hidden></div>
+    <div class="hovercard" id="hovercard" hidden></div>
+    <div class="minimap" aria-hidden="true"><canvas id="minimap" width="180" height="140"></canvas></div>
+
+    <div class="layerbar" role="group" aria-label="Show layers" id="layerBar"></div>
+    <div class="zoombar" role="toolbar" aria-label="Map controls">
+      <button data-cmd="zoom-in" title="Zoom in"><span aria-hidden="true">+</span><span class="visually-hidden">Zoom in</span></button>
+      <button data-cmd="zoom-out" title="Zoom out"><span aria-hidden="true">−</span><span class="visually-hidden">Zoom out</span></button>
+      <button data-cmd="recentre" title="Home: the whole map"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5M5.5 10v10h13V10M10 20v-5h4v5"/></svg><span class="visually-hidden">Home: the whole map</span></button>
+      <button data-cmd="rings" title="Show all rings at once" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="2"/><circle cx="12" cy="12" r="5.5"/><circle cx="12" cy="12" r="9"/></svg><span class="visually-hidden">Show all rings at once</span></button>
+      <button data-cmd="list" id="listToggle" title="Browse as a page" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6h12M8 12h12M8 18h12M4 6h.01M4 12h.01M4 18h.01"/></svg><span class="visually-hidden">Browse as a page</span></button>
+    </div>
+
+    <div class="edit-toolbar" id="editToolbar" role="toolbar" aria-label="Editing tools" hidden>
+      <button data-edit="add"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>Add node</button>
+      <button data-edit="link"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="12" r="2.5"/><path d="M8.5 12h7"/></svg>Add relationship</button>
+      <button data-edit="arrange" data-admin><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/></svg>Arrange</button>
+      <button data-edit="undo" title="Undo (Ctrl+Z)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 14 4 9l5-5M4 9h10a6 6 0 0 1 0 12h-3"/></svg>Undo</button>
+      <button data-edit="redo" title="Redo (Ctrl+Shift+Z)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 14 5-5-5-5M20 9H10a6 6 0 0 0 0 12h3"/></svg>Redo</button>
+      <button data-edit="queue" data-admin><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h10M4 18h7M16 16l2 2 4-4"/></svg>Review queue <span class="count" id="queueCount">0</span></button>
+    </div>
+
+    <section class="listview" id="listView" aria-label="List view of the map" hidden></section>
+
+    <!-- Up close: a stakeholder with their pass, the journey through the 5Ws, and goal paths -->
+    <div class="focus-hint intro-card" id="introCard" role="region" aria-label="Getting started" hidden></div>
+    <div class="focus-hint" id="focusHint" role="region" aria-label="Stakeholder" hidden></div>
+    <section class="journey" id="journey" aria-label="Stakeholder journey" hidden></section>
+    <div class="pathplayer" id="pathPlayer" role="region" aria-label="Goal path" hidden></div>
+  </main>
+
+  <!-- ============ Right: profile or node details ============ -->
+  <aside class="rightpanel" id="rightPanel" aria-label="Details" hidden>
+    <button class="icon-button rightpanel__close" id="rightClose" title="Close panel"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg><span class="visually-hidden">Close panel</span></button>
+    <div class="rightpanel__body" id="rightBody"></div>
+  </aside>
+
+  <!-- ============ Guide (decision-tree chatbot) ============ -->
+  <section class="bot" id="bot" aria-label="CONNECTS guide" hidden>
+    <header class="bot__header">
+      <div>
+        <h2 class="bot__title">CONNECTS guide</h2>
+        <p class="bot__sub">Answer a few questions and I'll fly you to the right place.</p>
+      </div>
+      <button class="icon-button" id="botClose" aria-label="Close guide"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+    </header>
+    <ol class="bot__log" id="botLog" aria-live="polite"></ol>
+    <div class="bot__options" id="botOptions"></div>
+  </section>
+
+  <div class="welcome" id="welcome" role="dialog" aria-modal="true" aria-label="Welcome to CONNECTS" hidden></div>
+  <div class="tut" id="tut" hidden></div>
+  <div class="ctxmenu" id="ctxMenu" role="menu" hidden></div>
+  <div class="modal-backdrop" id="modal" hidden><div class="modal" role="dialog" aria-modal="true" id="modalBox"></div></div>
+  <div class="toasts" id="toasts" aria-live="polite"></div>
+  <p id="announcer" class="visually-hidden" aria-live="polite"></p>
+
+
+  <!-- ============ Demo kiosk: attract screen (shown at once, before any script runs) ============ -->
+  <div class="kiosk-attract" id="kioskAttract" role="dialog" aria-label="CONNECTS: move the mouse or touch the screen to explore">
+    <canvas id="kioskCanvas" aria-hidden="true"></canvas>
+    <div class="kiosk-attract__brand"><svg class="brand__mark" viewBox="0 0 40 40" aria-hidden="true">
+        <line x1="10" y1="28" x2="20" y2="10"/><line x1="20" y1="10" x2="31" y2="25"/><line x1="10" y1="28" x2="31" y2="25"/>
+        <circle cx="10" cy="28" r="4.5"/><circle cx="20" cy="10" r="5.5"/><circle cx="31" cy="25" r="3.8"/>
+      </svg><span class="brand__text">CONNECTS</span></div>
+    <div class="kiosk-attract__caption" id="kioskCaption" aria-live="polite">
+      <p class="welcome__kicker" data-k></p>
+      <h2 class="kiosk-attract__title" data-t></h2>
+      <p class="kiosk-attract__sub" data-s></p>
+      <p class="kiosk-attract__src" data-r hidden></p>
+    </div>
+    <div class="kiosk-attract__finale" id="kioskFinale">
+      <svg class="brand__mark" viewBox="0 0 40 40" aria-hidden="true">
+        <line x1="10" y1="28" x2="20" y2="10"/><line x1="20" y1="10" x2="31" y2="25"/><line x1="10" y1="28" x2="31" y2="25"/>
+        <circle cx="10" cy="28" r="4.5"/><circle cx="20" cy="10" r="5.5"/><circle cx="31" cy="25" r="3.8"/>
+      </svg>
+      <span class="brand__text">CONNECTS</span>
+      <h2 class="welcome__title">Education that connects with society</h2>
+      <p class="welcome__lead">One interactive map of everyone involved in transdisciplinary education: who, what, when, why and how.</p>
+    </div>
+    <div class="kiosk-attract__hint"><span class="kiosk-attract__pulse" aria-hidden="true"></span>Move the mouse or touch the screen to explore
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3l14 7-6 2-2 6z"/></svg></div>
+    <div class="kiosk-attract__dots" id="kioskDots" aria-hidden="true"></div>
+  </div>
+  <div id="kioskGuide" hidden></div>
+  <div class="kiosk-still" id="kioskStill" role="alertdialog" aria-modal="true" aria-labelledby="kioskStillTitle" hidden>
+    <div class="kiosk-still__card">
+      <div class="kiosk-still__ring"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18"/><circle cx="20" cy="20" r="18"/></svg><span data-left>15</span></div>
+      <h2 id="kioskStillTitle">Are you still there?</h2>
+      <p>Move the mouse or touch the screen to keep exploring. Otherwise CONNECTS starts again for the next visitor.</p>
+      <div class="card-actions"><button class="link-button" type="button" data-restart>Start again now</button><button class="btn btn--primary" type="button">I’m still here</button></div>
+    </div>
+  </div>
+
+  <noscript><p class="fatal">The CONNECTS map needs JavaScript.</p></noscript>
+  <script src="kiosk/attract.js"></script>
+  <script src="kiosk/kiosk.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

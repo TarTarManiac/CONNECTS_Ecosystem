@@ -1,0 +1,3804 @@
+{
+ "systems": [
+  {
+   "id": "core",
+   "nodes": [
+    {
+     "id": "c-who-society",
+     "layer": "who",
+     "type": "context",
+     "title": "Society and end users",
+     "summary": "The people a challenge is ultimately about: residents, clients, patients, citizens.",
+     "body": "Transdisciplinary education does not stop at the partner organisation. Ask who lives with the problem and how their knowledge can enter the project, for example through interviews, co-creation sessions or a sounding board.",
+     "tags": [
+      "Partnerships"
+     ]
+    },
+    {
+     "id": "c-what-progassess",
+     "layer": "what",
+     "type": "activity",
+     "title": "Programme assessment",
+     "summary": "Reviewing a whole programme against its goals, with input from partners.",
+     "body": "Once a year the programme looks back on its courses, learning lines and partnerships. Partner feedback, student evaluations and impact stories are brought together and lead to concrete improvements.",
+     "layers": [
+      "who",
+      "why",
+      "how",
+      "when"
+     ],
+     "tags": [
+      "Assessment"
+     ],
+     "topic": "evaluation",
+     "why": [
+      "c-why-ci"
+     ],
+     "how": [
+      "c-how-evalfw"
+     ],
+     "when": [
+      "c-when-annual"
+     ]
+    },
+    {
+     "id": "c-when-kickoff",
+     "layer": "when",
+     "type": "milestone",
+     "title": "Semester kick-off",
+     "summary": "The start of a semester: partners, students and staff meet.",
+     "body": "Keep in mind: the first meeting sets the tone. Introduce the challenge in the partner's own words, show where the students will be in ten weeks, and agree on the first touch point.",
+     "next": [
+      "c-when-annual"
+     ]
+    },
+    {
+     "id": "c-when-annual",
+     "layer": "when",
+     "type": "milestone",
+     "title": "Annual cycle",
+     "summary": "The yearly rhythm of planning, running and evaluating education.",
+     "body": "Most programmes fix course descriptions about six months before a year starts. Partners plan budgets on their own cycle (often the calendar year). Align the two early.",
+     "next": [
+      "c-when-accred"
+     ]
+    },
+    {
+     "id": "c-when-accred",
+     "layer": "when",
+     "type": "milestone",
+     "title": "Accreditation visit",
+     "summary": "The external review of a programme, usually every six years.",
+     "body": "Keep in mind: collaboration with society is a strength reviewers ask about. Collect partner testimonials, student products and impact evidence along the way, not in the last month.",
+     "tags": [
+      "Assessment"
+     ]
+    },
+    {
+     "id": "c-why-impact",
+     "layer": "why",
+     "type": "principle",
+     "title": "Societal impact",
+     "summary": "Education that contributes to real challenges in society.",
+     "body": "Universities are expected to contribute to societal transitions (climate, health, inclusion). Working on real challenges with partners lets students learn while contributing, and lets society shape what is learned.",
+     "tags": [
+      "Partnerships"
+     ],
+     "res": [
+      [
+       "https://connects-research.nl/",
+       "About CONNECTS"
+      ]
+     ]
+    },
+    {
+     "id": "c-why-ci",
+     "layer": "why",
+     "type": "principle",
+     "title": "Continuous improvement",
+     "summary": "Learning from every cycle so the next one is better.",
+     "body": "Plan, do, check, act: every course and every partnership is evaluated, and the lessons are fed back into design. Small yearly improvements beat a big redesign every six years.",
+     "tags": [
+      "Assessment"
+     ]
+    },
+    {
+     "id": "c-why-tdl",
+     "layer": "why",
+     "type": "principle",
+     "title": "Transdisciplinary learning",
+     "summary": "Learning across disciplines and with societal actors, on problems nobody owns alone.",
+     "body": "Theory: transdisciplinarity goes beyond interdisciplinarity by including non-academic knowledge (practitioners, citizens) in defining the problem and creating solutions (Klein; Pohl and Hirsch Hadorn). For students this means dealing with uncertainty, perspective-taking and reflexivity: competences that a single-discipline course rarely trains.",
+     "tags": [
+      "Curriculum Design",
+      "Innovation"
+     ],
+     "res": [
+      [
+       "https://www.uu.nl/en/research/transdisciplinary-field-guide/transdisciplinary-education/what-is-it",
+       "Transdisciplinary field guide (Utrecht University)"
+      ]
+     ]
+    },
+    {
+     "id": "c-why-reciprocity",
+     "layer": "why",
+     "type": "principle",
+     "title": "Reciprocity: value for everyone",
+     "summary": "A collaboration lasts when students, staff and partners all gain from it.",
+     "body": "Make the value explicit for each party at the start: learning for students, fresh perspectives and capacity for partners, relevance and research input for staff. Revisit it at the end.",
+     "tags": [
+      "Partnerships"
+     ]
+    },
+    {
+     "id": "c-how-cocreation",
+     "layer": "how",
+     "type": "method",
+     "title": "Co-creation workshop",
+     "summary": "A structured session where students, staff and partners shape the challenge together.",
+     "body": "Detailed steps:\n1. Invite one or two people per party, plus someone who lives with the problem.\n2. Warm up: everyone describes the problem in one sentence from their own view.\n3. Map stakeholders and their interests on one sheet.\n4. Agree on the core question and what a useful result looks like.\n5. Close with who does what before the next meeting.\nTip: let the partner, not the lecturer, present the problem.",
+     "tags": [
+      "Curriculum Design",
+      "Partnerships"
+     ]
+    },
+    {
+     "id": "c-how-evalfw",
+     "layer": "how",
+     "type": "method",
+     "title": "Evaluation framework",
+     "summary": "The agreed set of questions and evidence used to evaluate a programme.",
+     "body": "Combine three sources: student learning (assessment results, reflections), partner value (short interview or survey) and process (what went well, what to change). Use the same questions every year so trends become visible.",
+     "tags": [
+      "Assessment"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "role-course-coordinator",
+   "title": "Course coordinator",
+   "summary": "You run a course or module and want to bring a societal or industry challenge into it.",
+   "body": "Bring a real-world challenge into your course. This planet walks you from checking whether your course is ready, to finding and agreeing with a partner, designing the challenge, running it, and assessing and evaluating it.",
+   "tags": [
+    "Teaching"
+   ],
+   "nodes": [
+    {
+     "id": "cc-who-uas",
+     "layer": "who",
+     "type": "context",
+     "title": "At a university of applied sciences",
+     "summary": "Practice-oriented programmes, often with regional companies and municipalities.",
+     "body": "Partners are usually close by and expect usable results. Courses are often organised in blocks of 8 to 10 weeks with fixed project weeks, so plan the partner's availability around those.",
+     "rel": [
+      "cc-what-partner",
+      "cc-what-roles"
+     ]
+    },
+    {
+     "id": "cc-who-ru",
+     "layer": "who",
+     "type": "context",
+     "title": "At a research university",
+     "summary": "Research-led programmes, where partners can act as co-researchers.",
+     "body": "There is often more room for open inquiry and longer projects. Watch out that the academic framing does not push the partner's question aside: agree on a result the partner can use.",
+     "rel": [
+      "cc-what-challenge",
+      "cc-what-assess"
+     ]
+    },
+    {
+     "id": "cc-who-beginner",
+     "layer": "who",
+     "type": "context",
+     "title": "First time working with a partner",
+     "summary": "You have not yet run a course with an external partner.",
+     "body": "Start small: one partner, one clear question, and a course where you have room to adjust. Follow the pathway in order and use the readiness checklist first.",
+     "rel": [
+      "cc-what-ready",
+      "cc-what-goals",
+      "cc-what-agree"
+     ]
+    },
+    {
+     "id": "cc-who-expert",
+     "layer": "who",
+     "type": "context",
+     "title": "Experienced, want to go transdisciplinary",
+     "summary": "You have run challenge-based courses and want to open them up further.",
+     "body": "Next steps are usually: mixing disciplines in student teams, involving the people who live with the problem, and assessing reflexivity and collaboration, not only the product.",
+     "rel": [
+      "cc-what-challenge",
+      "cc-what-assess",
+      "cc-what-network"
+     ]
+    },
+    {
+     "id": "cc-what-ready",
+     "layer": "what",
+     "type": "activity",
+     "title": "Check if your course is ready",
+     "summary": "Ten questions to check before you start.",
+     "body": "Before you contact a partner, check timing, group size, room in the assessment, supervision capacity and how you will handle confidentiality.",
+     "topic": "readiness",
+     "next": [
+      "cc-what-goals"
+     ],
+     "why": [
+      "cc-why-partners"
+     ],
+     "how": [
+      "cc-how-readiness"
+     ],
+     "when": [
+      "cc-when-before"
+     ]
+    },
+    {
+     "id": "cc-what-goals",
+     "layer": "what",
+     "type": "activity",
+     "title": "Set learning outcomes for the collaboration",
+     "summary": "Decide which learning outcomes the partner's challenge should serve.",
+     "body": "A collaboration is a means, not a goal. Decide which outcomes the challenge serves (e.g. dealing with complexity, stakeholder communication) and how much room the course has for an open-ended question.",
+     "topic": "getting-started",
+     "next": [
+      "cc-what-partner",
+      "cc-what-network"
+     ],
+     "why": [
+      "cc-why-alignment",
+      "c-why-tdl"
+     ],
+     "how": [
+      "cc-how-outcomes",
+      "cc-how-workbook"
+     ],
+     "when": [
+      "cc-when-before"
+     ]
+    },
+    {
+     "id": "cc-what-partner",
+     "layer": "what",
+     "type": "activity",
+     "title": "Find a partner",
+     "summary": "Where to look and how to make the first contact.",
+     "body": "Use existing networks of your programme, the valorisation or liaison office and alumni. Start with a conversation about mutual goals, not with a project plan.",
+     "topic": "find-partner",
+     "next": [
+      "cc-what-agree"
+     ],
+     "why": [
+      "c-why-reciprocity"
+     ],
+     "how": [
+      "cc-how-finding"
+     ],
+     "when": [
+      "cc-when-before"
+     ]
+    },
+    {
+     "id": "cc-what-network",
+     "layer": "what",
+     "type": "activity",
+     "title": "Or: join an existing partner network",
+     "summary": "A branch: work with partners your programme already knows.",
+     "body": "Many programmes have a partner portfolio, living lab or regional network. Joining one saves time and gives you a partner who already knows how education works.",
+     "topic": "find-partner",
+     "next": [
+      "cc-what-agree"
+     ],
+     "why": [
+      "c-why-reciprocity"
+     ],
+     "how": [
+      "cc-how-finding"
+     ],
+     "when": [
+      "cc-when-before"
+     ]
+    },
+    {
+     "id": "cc-what-agree",
+     "layer": "what",
+     "type": "activity",
+     "title": "Make a collaboration agreement",
+     "summary": "What to put on paper before you start.",
+     "body": "Cover deliverables, availability of the partner, intellectual property, confidentiality and what happens when the challenge changes mid-course.",
+     "topic": "agreements",
+     "next": [
+      "cc-what-challenge"
+     ],
+     "why": [
+      "cc-why-expectations"
+     ],
+     "how": [
+      "cc-how-agreement"
+     ],
+     "when": [
+      "cc-when-before"
+     ]
+    },
+    {
+     "id": "cc-what-challenge",
+     "layer": "what",
+     "type": "activity",
+     "title": "Co-formulate the challenge",
+     "summary": "Turn the partner's question into a learnable challenge, together.",
+     "body": "A good challenge is open enough for students to explore and concrete enough for the partner to use the outcome. Formulate it with the partner, not for them.",
+     "topic": "challenge",
+     "next": [
+      "cc-what-roles",
+      "cc-what-ethics"
+     ],
+     "why": [
+      "c-why-tdl",
+      "cc-why-wicked"
+     ],
+     "how": [
+      "cc-how-challenge",
+      "c-how-cocreation"
+     ],
+     "when": [
+      "cc-when-design"
+     ]
+    },
+    {
+     "id": "cc-what-roles",
+     "layer": "what",
+     "type": "activity",
+     "title": "Agree on roles and supervision",
+     "summary": "Who does what during the course.",
+     "body": "Clarify the roles of lecturer, tutor, partner and student team. Decide who answers content questions and who handles process and conflicts.",
+     "topic": "roles",
+     "next": [
+      "cc-what-run"
+     ],
+     "why": [
+      "cc-why-expectations"
+     ],
+     "how": [
+      "cc-how-roles"
+     ],
+     "when": [
+      "cc-when-design"
+     ]
+    },
+    {
+     "id": "cc-what-ethics",
+     "layer": "what",
+     "type": "activity",
+     "title": "Or also: check ethics, data and privacy",
+     "summary": "A branch for projects with people or personal data.",
+     "body": "Check whether students will collect personal data, need ethical approval or will work with vulnerable groups. Do this before the course starts; approval can take weeks.",
+     "topic": "ethics",
+     "next": [
+      "cc-what-run"
+     ],
+     "why": [
+      "cc-why-ethics"
+     ],
+     "how": [
+      "cc-how-ethics"
+     ],
+     "when": [
+      "cc-when-design"
+     ]
+    },
+    {
+     "id": "cc-what-run",
+     "layer": "what",
+     "type": "activity",
+     "title": "Run the course with the partner",
+     "summary": "Kick-off, fixed touch points and a final presentation.",
+     "body": "Plan three moments with the partner: kick-off (the partner presents the challenge), mid-term (students test early ideas) and a final presentation. Keep a short line open in between.",
+     "topic": "design",
+     "next": [
+      "cc-what-assess"
+     ],
+     "why": [
+      "cc-why-feedback"
+     ],
+     "how": [
+      "cc-how-engaged"
+     ],
+     "when": [
+      "cc-when-during"
+     ]
+    },
+    {
+     "id": "cc-what-assess",
+     "layer": "what",
+     "type": "activity",
+     "title": "Assess student learning",
+     "summary": "Grade fairly: separate learning from the partner's satisfaction.",
+     "body": "Separate what you assess (student learning, process and product) from what the partner values. Partners can give feedback and input, but the examiner decides on the grade.",
+     "topic": "assessment",
+     "next": [
+      "cc-what-evaluate"
+     ],
+     "why": [
+      "cc-why-feedback",
+      "cc-why-alignment"
+     ],
+     "how": [
+      "cc-how-rubric"
+     ],
+     "when": [
+      "cc-when-after"
+     ]
+    },
+    {
+     "id": "cc-what-evaluate",
+     "layer": "what",
+     "type": "activity",
+     "title": "Evaluate and keep the partner",
+     "summary": "Look back together and plan the next round.",
+     "body": "Evaluate with students and the partner, share what will change, and close with a thank-you and the students' best work. A partner who felt heard comes back.",
+     "topic": "evaluation",
+     "why": [
+      "c-why-ci",
+      "c-why-reciprocity"
+     ],
+     "how": [
+      "cc-how-evaluation",
+      "cc-how-engaged"
+     ],
+     "when": [
+      "cc-when-after"
+     ]
+    },
+    {
+     "id": "cc-when-before",
+     "layer": "when",
+     "type": "milestone",
+     "title": "6 to 9 months before the course",
+     "summary": "Find a partner, agree, and fix the course description.",
+     "body": "Keep in mind: course descriptions and study guides are often fixed half a year ahead, and partners need budget and staff time approved. Starting late is the most common reason collaborations fail.",
+     "next": [
+      "cc-when-design"
+     ]
+    },
+    {
+     "id": "cc-when-design",
+     "layer": "when",
+     "type": "milestone",
+     "title": "3 months before: design period",
+     "summary": "Write the challenge, agree on roles, check ethics.",
+     "body": "Keep in mind: ethical approval and data agreements can take 4 to 8 weeks. Share the draft challenge brief with the partner and one student for a reality check.",
+     "next": [
+      "cc-when-during"
+     ]
+    },
+    {
+     "id": "cc-when-during",
+     "layer": "when",
+     "type": "milestone",
+     "title": "During the course",
+     "summary": "Kick-off, mid-term and final presentation.",
+     "body": "Keep in mind: partners have busy diaries. Put the three touch points in their calendar at the start, and send a two-line update between them.",
+     "next": [
+      "cc-when-after"
+     ]
+    },
+    {
+     "id": "cc-when-after",
+     "layer": "when",
+     "type": "milestone",
+     "title": "Within a month after the course",
+     "summary": "Grades, evaluation and the thank-you.",
+     "body": "Keep in mind: memories fade fast. Evaluate within two weeks, and send the partner the results and what you will change before they plan their next year."
+    },
+    {
+     "id": "cc-why-partners",
+     "layer": "why",
+     "type": "resource",
+     "title": "Why work with partners?",
+     "summary": "Students learn more on problems that matter to someone outside the university.",
+     "body": "Authentic tasks raise motivation and transfer (situated learning: Lave and Wenger). Partners gain fresh perspectives. This snippet explains the core idea and its limits.",
+     "collection": "snippet",
+     "res": [
+      [
+       "https://connects-research.nl/learning-snippets/why-partners",
+       "Watch the snippet"
+      ]
+     ]
+    },
+    {
+     "id": "cc-why-alignment",
+     "layer": "why",
+     "type": "principle",
+     "title": "Constructive alignment",
+     "summary": "Outcomes, activities and assessment must point the same way.",
+     "body": "Theory (Biggs): students learn what the assessment rewards. If the outcome is \"collaborate with stakeholders\", the activities must include real stakeholder contact and the assessment must look at it.",
+     "tags": [
+      "Curriculum Design"
+     ]
+    },
+    {
+     "id": "cc-why-wicked",
+     "layer": "why",
+     "type": "principle",
+     "title": "Wicked problems need open challenges",
+     "summary": "Real societal problems have no single right answer.",
+     "body": "Theory (Rittel and Webber): wicked problems are ill-defined and change when you work on them. A challenge that is too closed turns into an assignment; one that is too open overwhelms students. Aim for a clear question with an open route."
+    },
+    {
+     "id": "cc-why-expectations",
+     "layer": "why",
+     "type": "principle",
+     "title": "Explicit expectations prevent friction",
+     "summary": "Most conflicts come from unspoken assumptions.",
+     "body": "Partners, lecturers and students each bring their own picture of \"a good result\". Writing roles and expectations down early is the cheapest way to avoid disappointment later."
+    },
+    {
+     "id": "cc-why-ethics",
+     "layer": "why",
+     "type": "principle",
+     "title": "Care for people and data",
+     "summary": "Students act on behalf of the university when they meet people.",
+     "body": "Research ethics and the GDPR apply to student projects too. Protecting participants also protects the partner's reputation and the students.",
+     "tags": [
+      "Ethics and privacy"
+     ]
+    },
+    {
+     "id": "cc-why-feedback",
+     "layer": "why",
+     "type": "principle",
+     "title": "Feedback drives learning",
+     "summary": "Timely, specific feedback has one of the largest effects on learning.",
+     "body": "Theory (Hattie and Timperley): feedback works when it answers where am I going, how am I going and where to next. Partners can give powerful feedback on relevance; lecturers on learning.",
+     "tags": [
+      "Assessment"
+     ]
+    },
+    {
+     "id": "cc-how-readiness",
+     "layer": "how",
+     "type": "method",
+     "title": "Course readiness checklist",
+     "summary": "Ten questions to check before you start.",
+     "body": "Detailed steps:\n1. Is there room in the course for an open question?\n2. Is the group size manageable for one partner?\n3. Can the assessment value process as well as product?\n4. Who supervises, and for how many hours?\n5. How will you handle confidentiality?\nTip: discuss the answers with a colleague who has done it before.",
+     "collection": "checklist",
+     "topic": "readiness",
+     "res": [
+      [
+       "https://connects-research.nl/checklists/course-readiness",
+       "Open the checklist"
+      ]
+     ]
+    },
+    {
+     "id": "cc-how-outcomes",
+     "layer": "how",
+     "type": "method",
+     "title": "Writing collaboration learning outcomes",
+     "summary": "A method to phrase outcomes the challenge can serve.",
+     "body": "Detailed steps:\n1. Start from the existing course outcomes.\n2. Add at most two collaboration outcomes (e.g. \"integrates stakeholder perspectives into a design\").\n3. Check each outcome against an activity and an assessment criterion.\nTip: use verbs you can observe.",
+     "tags": [
+      "Curriculum Design"
+     ]
+    },
+    {
+     "id": "cc-how-finding",
+     "layer": "how",
+     "type": "resource",
+     "title": "Finding partners: where to look",
+     "summary": "Networks, liaison offices, alumni and living labs.",
+     "body": "Tools: your programme's partner list, the university liaison or valorisation office, alumni on LinkedIn, regional living labs. Method: a 30-minute exploratory call about mutual goals.",
+     "collection": "resource",
+     "topic": "find-partner",
+     "res": [
+      [
+       "https://connects-research.nl/resources/finding-partners",
+       "Open the resource"
+      ]
+     ]
+    },
+    {
+     "id": "cc-how-agreement",
+     "layer": "how",
+     "type": "method",
+     "title": "Collaboration agreement checklist",
+     "summary": "What to put on paper.",
+     "body": "Detailed steps:\n1. Deliverables and what the partner may do with them.\n2. Partner availability (hours, touch points).\n3. Intellectual property and confidentiality.\n4. What happens when the challenge changes.\n5. Contact persons on both sides.",
+     "collection": "checklist",
+     "topic": "agreements",
+     "res": [
+      [
+       "https://connects-research.nl/checklists/collaboration-agreement",
+       "Open the checklist"
+      ]
+     ]
+    },
+    {
+     "id": "cc-how-challenge",
+     "layer": "how",
+     "type": "method",
+     "title": "Challenge formulation module",
+     "summary": "Full module on scoping, stakeholder mapping and success criteria.",
+     "body": "Method: scope the problem, map stakeholders, define what a useful result is for the partner and what a good learning result is for students. Includes worked examples.",
+     "collection": "material",
+     "topic": "challenge",
+     "res": [
+      [
+       "https://connects-research.nl/learning-materials/challenge-formulation",
+       "Open the module"
+      ]
+     ]
+    },
+    {
+     "id": "cc-how-roles",
+     "layer": "how",
+     "type": "resource",
+     "title": "Roles and supervision overview",
+     "summary": "Who answers which questions.",
+     "body": "Tool: a one-page role chart (lecturer, tutor, partner, student team). Tip: make one person the \"single point of contact\" for the partner.",
+     "collection": "resource",
+     "topic": "roles",
+     "res": [
+      [
+       "https://connects-research.nl/resources/roles",
+       "Open the resource"
+      ]
+     ]
+    },
+    {
+     "id": "cc-how-ethics",
+     "layer": "how",
+     "type": "method",
+     "title": "Ethics, data and privacy checklist",
+     "summary": "Avoid surprises with data and people.",
+     "body": "Detailed steps:\n1. Will students collect personal data? Then a data management plan is needed.\n2. Will they talk to vulnerable people? Check with the ethics committee.\n3. Who stores the data, and for how long?",
+     "collection": "checklist",
+     "topic": "ethics",
+     "res": [
+      [
+       "https://connects-research.nl/checklists/ethics-data",
+       "Open the checklist"
+      ]
+     ]
+    },
+    {
+     "id": "cc-how-rubric",
+     "layer": "how",
+     "type": "method",
+     "title": "Rubrics for process and product",
+     "summary": "Assess collaboration and outcome fairly.",
+     "body": "Tool: a rubric with criteria for the product, the process (collaboration, stakeholder involvement) and reflection. Tip: let the partner score \"usefulness\" as advice to the examiner.",
+     "collection": "material",
+     "topic": "assessment",
+     "res": [
+      [
+       "https://connects-research.nl/learning-materials/assessment",
+       "Open the materials"
+      ]
+     ]
+    },
+    {
+     "id": "cc-how-evaluation",
+     "layer": "how",
+     "type": "resource",
+     "title": "Course evaluation with students and partners",
+     "summary": "Short formats that give useful answers.",
+     "body": "Method: a 20-minute \"start, stop, continue\" with the partner and a short student survey. Feed the results into programme assessment.",
+     "collection": "resource",
+     "topic": "evaluation",
+     "res": [
+      [
+       "https://connects-research.nl/resources/course-evaluation",
+       "Open the resource"
+      ]
+     ]
+    },
+    {
+     "id": "cc-how-engaged",
+     "layer": "how",
+     "type": "resource",
+     "title": "Keeping partners engaged",
+     "summary": "Small habits that make partners come back.",
+     "body": "Tips: plan fixed touch points, share student output early, invite the partner to the final presentation, and send a thank-you with what you learned.",
+     "collection": "snippet",
+     "topic": "sustain",
+     "res": [
+      [
+       "https://connects-research.nl/learning-snippets/engaged-partners",
+       "Watch the snippet"
+      ]
+     ]
+    },
+    {
+     "id": "cc-how-workbook",
+     "layer": "how",
+     "type": "document",
+     "title": "Course design workbook",
+     "summary": "Step-by-step worksheets for your course.",
+     "body": "Tool: printable worksheets that follow this pathway, from readiness to evaluation.",
+     "collection": "workbook",
+     "topic": "workbook",
+     "res": [
+      [
+       "https://connects-research.nl/workbook/course-coordinator",
+       "Open the workbook"
+      ]
+     ]
+    }
+   ],
+   "next": []
+  },
+  {
+   "id": "role-program-director",
+   "title": "Program director",
+   "summary": "You shape a whole programme and want collaboration with partners to be structural, not incidental.",
+   "body": "Make collaboration with society part of the programme: from a shared vision to learning lines, a partner portfolio, staff support and quality assurance.",
+   "tags": [
+    "Curriculum Design"
+   ],
+   "nodes": [
+    {
+     "id": "pd-who-starting",
+     "layer": "who",
+     "type": "context",
+     "title": "Programme just starting with partners",
+     "summary": "A few lecturers work with partners; the programme has no shared approach yet.",
+     "body": "Focus first on a shared vision and a readiness scan. Build on the lecturers who already do it.",
+     "rel": [
+      "pd-what-vision",
+      "pd-what-scan"
+     ]
+    },
+    {
+     "id": "pd-who-scaling",
+     "layer": "who",
+     "type": "context",
+     "title": "Programme scaling up",
+     "summary": "Collaboration exists in several courses and you want it to become a learning line.",
+     "body": "Focus on the learning line, framework agreements with key partners and staff development.",
+     "rel": [
+      "pd-what-line",
+      "pd-what-framework",
+      "pd-what-staff"
+     ]
+    },
+    {
+     "id": "pd-who-uas",
+     "layer": "who",
+     "type": "context",
+     "title": "Applied sciences or research university",
+     "summary": "The type of institution changes which partners fit and how projects are framed.",
+     "body": "Applied sciences: regional partners and practice-based projects. Research universities: research-linked challenges and longer partnerships. Both can be transdisciplinary."
+    },
+    {
+     "id": "pd-what-vision",
+     "layer": "what",
+     "type": "activity",
+     "title": "Build a shared vision",
+     "summary": "Why and where collaboration fits in this programme.",
+     "body": "Bring lecturers, students and two or three partners together to agree why the programme works with society and what graduates should be able to do because of it.",
+     "topic": "getting-started",
+     "next": [
+      "pd-what-scan"
+     ],
+     "why": [
+      "pd-why-structural",
+      "c-why-impact"
+     ],
+     "how": [
+      "pd-how-vision"
+     ],
+     "when": [
+      "pd-when-spring"
+     ]
+    },
+    {
+     "id": "pd-what-scan",
+     "layer": "what",
+     "type": "activity",
+     "title": "Scan programme readiness",
+     "summary": "Where does the programme stand?",
+     "body": "Map which courses already work with partners, which outcomes they serve and where the gaps are.",
+     "topic": "readiness",
+     "next": [
+      "pd-what-line"
+     ],
+     "why": [
+      "pd-why-structural"
+     ],
+     "how": [
+      "pd-how-scan"
+     ],
+     "when": [
+      "pd-when-spring"
+     ]
+    },
+    {
+     "id": "pd-what-line",
+     "layer": "what",
+     "type": "activity",
+     "title": "Design a collaboration learning line",
+     "summary": "From one course to a line across the years.",
+     "body": "Plan increasing complexity: year 1 a guided partner case, year 2 a team challenge, year 3 or 4 an open transdisciplinary project with several stakeholders.",
+     "topic": "design",
+     "next": [
+      "pd-what-portfolio",
+      "pd-what-staff"
+     ],
+     "why": [
+      "pd-why-learnline",
+      "c-why-tdl"
+     ],
+     "how": [
+      "pd-how-learnlines",
+      "pd-how-ethics"
+     ],
+     "when": [
+      "pd-when-spring"
+     ]
+    },
+    {
+     "id": "pd-what-portfolio",
+     "layer": "what",
+     "type": "activity",
+     "title": "Build a partner portfolio",
+     "summary": "Map and prioritise partners at programme level.",
+     "body": "Keep one overview of partners, contact persons, projects and satisfaction, so courses do not compete for the same partner.",
+     "topic": "find-partner",
+     "next": [
+      "pd-what-framework"
+     ],
+     "why": [
+      "c-why-reciprocity"
+     ],
+     "how": [
+      "pd-how-portfolio",
+      "pd-how-sustain"
+     ],
+     "when": [
+      "pd-when-year"
+     ]
+    },
+    {
+     "id": "pd-what-staff",
+     "layer": "what",
+     "type": "activity",
+     "title": "Or in parallel: support and train staff",
+     "summary": "Lecturers are the bottleneck; give them time and skills.",
+     "body": "Offer staff development on coaching, working with partners and assessing collaboration, and reserve hours in the task load.",
+     "topic": "roles",
+     "next": [
+      "pd-what-framework"
+     ],
+     "why": [
+      "pd-why-staff"
+     ],
+     "how": [
+      "pd-how-staffdev",
+      "pd-how-roles"
+     ],
+     "when": [
+      "pd-when-year"
+     ]
+    },
+    {
+     "id": "pd-what-framework",
+     "layer": "what",
+     "type": "activity",
+     "title": "Set up framework agreements",
+     "summary": "Long-term agreements with key partners.",
+     "body": "A framework agreement covers IP, confidentiality and expectations once, so individual courses only add a short project annex.",
+     "topic": "agreements",
+     "next": [
+      "pd-what-qa"
+     ],
+     "why": [
+      "pd-why-structural"
+     ],
+     "how": [
+      "pd-how-framework"
+     ],
+     "when": [
+      "pd-when-year"
+     ]
+    },
+    {
+     "id": "pd-what-qa",
+     "layer": "what",
+     "type": "activity",
+     "title": "Embed it in quality assurance",
+     "summary": "Fit collaboration into the QA cycle.",
+     "body": "Add partner feedback and collaboration outcomes to course evaluations and the yearly programme assessment.",
+     "topic": "evaluation",
+     "next": [
+      "pd-what-impact"
+     ],
+     "why": [
+      "c-why-ci"
+     ],
+     "how": [
+      "pd-how-qa",
+      "c-how-evalfw"
+     ],
+     "when": [
+      "pd-when-qa"
+     ]
+    },
+    {
+     "id": "pd-what-impact",
+     "layer": "what",
+     "type": "activity",
+     "title": "Measure impact",
+     "summary": "Impact for students, partners and society.",
+     "body": "Combine learning results, partner value and stories of change. Report them to the board and to partners.",
+     "topic": "impact-measure",
+     "why": [
+      "c-why-impact"
+     ],
+     "how": [
+      "pd-how-impact",
+      "pd-how-workbook"
+     ],
+     "when": [
+      "pd-when-qa"
+     ]
+    },
+    {
+     "id": "pd-when-spring",
+     "layer": "when",
+     "type": "milestone",
+     "title": "Spring: programme planning",
+     "summary": "Changes for next year must be decided now.",
+     "body": "Keep in mind: curriculum changes often need approval by the programme committee and the examination board months ahead.",
+     "next": [
+      "pd-when-year"
+     ]
+    },
+    {
+     "id": "pd-when-year",
+     "layer": "when",
+     "type": "milestone",
+     "title": "During the academic year",
+     "summary": "Partner portfolio and staff development run continuously.",
+     "body": "Keep in mind: check in with key partners twice a year, not only when a course needs them.",
+     "next": [
+      "pd-when-qa"
+     ]
+    },
+    {
+     "id": "pd-when-qa",
+     "layer": "when",
+     "type": "milestone",
+     "title": "Yearly QA cycle",
+     "summary": "Programme assessment and reporting.",
+     "body": "Keep in mind: collect evidence during the year so the yearly report and the accreditation visit are not a last-minute search."
+    },
+    {
+     "id": "pd-why-structural",
+     "layer": "why",
+     "type": "principle",
+     "title": "Structural, not incidental",
+     "summary": "Collaboration that depends on one enthusiastic lecturer disappears when they leave.",
+     "body": "Embedding collaboration in vision, curriculum and agreements makes it robust and fair for all students."
+    },
+    {
+     "id": "pd-why-learnline",
+     "layer": "why",
+     "type": "principle",
+     "title": "Learning lines build competence step by step",
+     "summary": "Complex competences grow through repeated, increasingly open practice.",
+     "body": "Theory: scaffolding (Wood, Bruner and Ross) and the four-component instructional design model (van Merriënboer) both argue for whole tasks with decreasing support.",
+     "tags": [
+      "Curriculum Design"
+     ]
+    },
+    {
+     "id": "pd-why-staff",
+     "layer": "why",
+     "type": "principle",
+     "title": "Staff make or break it",
+     "summary": "Coaching students on open problems is a different job than lecturing.",
+     "body": "Without time and support, lecturers fall back on closed assignments. Staff development is an investment in quality."
+    },
+    {
+     "id": "pd-how-vision",
+     "layer": "how",
+     "type": "resource",
+     "title": "Building a shared vision",
+     "summary": "How other programmes started.",
+     "body": "Method: a two-hour vision session with a \"graduate profile\" exercise. Tip: invite a partner to tell what they need from graduates.",
+     "collection": "snippet",
+     "res": [
+      [
+       "https://connects-research.nl/learning-snippets/shared-vision",
+       "Watch the snippet"
+      ]
+     ]
+    },
+    {
+     "id": "pd-how-scan",
+     "layer": "how",
+     "type": "method",
+     "title": "Programme readiness scan",
+     "summary": "Where does your programme stand?",
+     "body": "Detailed steps:\n1. List all courses with external partners.\n2. Note outcomes, year and partner type.\n3. Mark gaps and overlaps.\n4. Pick two quick wins and one long-term change.",
+     "collection": "checklist",
+     "topic": "readiness",
+     "res": [
+      [
+       "https://connects-research.nl/checklists/programme-readiness",
+       "Open the scan"
+      ]
+     ]
+    },
+    {
+     "id": "pd-how-learnlines",
+     "layer": "how",
+     "type": "method",
+     "title": "Designing a learning line",
+     "summary": "Module on collaboration learning lines.",
+     "body": "Method: draw the line year by year with increasing openness, number of stakeholders and student autonomy.",
+     "collection": "material",
+     "topic": "challenge",
+     "res": [
+      [
+       "https://connects-research.nl/learning-materials/learning-lines",
+       "Open the module"
+      ]
+     ]
+    },
+    {
+     "id": "pd-how-portfolio",
+     "layer": "how",
+     "type": "resource",
+     "title": "Partner portfolio tool",
+     "summary": "Map and prioritise partners.",
+     "body": "Tool: a shared spreadsheet or CRM with partner, contact, projects, satisfaction and next contact date.",
+     "collection": "resource",
+     "topic": "find-partner",
+     "res": [
+      [
+       "https://connects-research.nl/resources/partner-portfolio",
+       "Open the resource"
+      ]
+     ]
+    },
+    {
+     "id": "pd-how-framework",
+     "layer": "how",
+     "type": "method",
+     "title": "Framework agreement checklist",
+     "summary": "Long-term agreements with partners.",
+     "body": "Detailed steps:\n1. Agree on IP and confidentiality once.\n2. Define a short project annex template.\n3. Name a relationship owner on both sides.\n4. Review the agreement every two years.",
+     "collection": "checklist",
+     "topic": "agreements",
+     "res": [
+      [
+       "https://connects-research.nl/checklists/framework-agreement",
+       "Open the checklist"
+      ]
+     ]
+    },
+    {
+     "id": "pd-how-staffdev",
+     "layer": "how",
+     "type": "method",
+     "title": "Staff development programme",
+     "summary": "Training for lecturers.",
+     "body": "Method: short modules on coaching open projects, working with partners and assessing collaboration; peer intervision every term.",
+     "collection": "material",
+     "res": [
+      [
+       "https://connects-research.nl/learning-materials/staff-development",
+       "Open the materials"
+      ]
+     ]
+    },
+    {
+     "id": "pd-how-roles",
+     "layer": "how",
+     "type": "resource",
+     "title": "Roles in the programme",
+     "summary": "Coordinator, liaison, lecturer, partner.",
+     "body": "Tool: a role description for a partnership liaison who supports lecturers and keeps the portfolio.",
+     "collection": "resource",
+     "topic": "roles",
+     "res": [
+      [
+       "https://connects-research.nl/resources/programme-roles",
+       "Open the resource"
+      ]
+     ]
+    },
+    {
+     "id": "pd-how-ethics",
+     "layer": "how",
+     "type": "resource",
+     "title": "Ethics and data policy",
+     "summary": "Programme-level agreements.",
+     "body": "Tool: one programme-wide procedure for ethics review and data management in student projects.",
+     "collection": "resource",
+     "topic": "ethics",
+     "res": [
+      [
+       "https://connects-research.nl/resources/ethics-policy",
+       "Open the resource"
+      ]
+     ]
+    },
+    {
+     "id": "pd-how-qa",
+     "layer": "how",
+     "type": "resource",
+     "title": "Quality assurance for collaboration",
+     "summary": "Fit collaboration into your QA cycle.",
+     "body": "Method: add three partner questions to every course evaluation and one paragraph on collaboration to the yearly report.",
+     "collection": "resource",
+     "topic": "evaluation",
+     "res": [
+      [
+       "https://connects-research.nl/resources/quality-assurance",
+       "Open the resource"
+      ]
+     ]
+    },
+    {
+     "id": "pd-how-impact",
+     "layer": "how",
+     "type": "method",
+     "title": "Measuring impact",
+     "summary": "Impact for partners and society.",
+     "body": "Method: combine numbers (projects, partners, students) with stories of change gathered with the most significant change technique.",
+     "collection": "material",
+     "topic": "impact-measure",
+     "res": [
+      [
+       "https://connects-research.nl/learning-materials/impact",
+       "Open the module"
+      ]
+     ]
+    },
+    {
+     "id": "pd-how-sustain",
+     "layer": "how",
+     "type": "resource",
+     "title": "Sustaining relationships",
+     "summary": "Keep the network alive.",
+     "body": "Tips: a yearly partner event, a newsletter with student work, and one named contact per partner.",
+     "collection": "snippet",
+     "topic": "sustain",
+     "res": [
+      [
+       "https://connects-research.nl/learning-snippets/sustaining",
+       "Watch the snippet"
+      ]
+     ]
+    },
+    {
+     "id": "pd-how-workbook",
+     "layer": "how",
+     "type": "document",
+     "title": "Programme workbook",
+     "summary": "Plan the programme-wide approach.",
+     "body": "Tool: worksheets for vision, learning line, portfolio and QA.",
+     "collection": "workbook",
+     "topic": "workbook",
+     "res": [
+      [
+       "https://connects-research.nl/workbook/program-director",
+       "Open the workbook"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "role-external-stakeholder",
+   "title": "External stakeholder",
+   "summary": "You represent a municipality, public body or community and want to work with students and staff.",
+   "body": "Work with students and staff on a public challenge: know what to expect, find the right programme, write a challenge brief, take your role during the project and use the results.",
+   "tags": [
+    "Partnerships"
+   ],
+   "nodes": [
+    {
+     "id": "ex-who-municipality",
+     "layer": "who",
+     "type": "context",
+     "title": "Municipality or public body",
+     "summary": "Policy questions, public budgets and political cycles.",
+     "body": "Your questions are often broad (liveability, energy transition). Expect advice and prototypes, not finished policy. Plan around the policy and budget cycle.",
+     "rel": [
+      "ex-what-brief",
+      "ex-what-use"
+     ]
+    },
+    {
+     "id": "ex-who-community",
+     "layer": "who",
+     "type": "context",
+     "title": "Community or residents' group",
+     "summary": "Grassroots knowledge, few staff hours.",
+     "body": "Your knowledge of the neighbourhood is exactly what students lack. Ask the programme for a coordinator who handles logistics so your volunteers can focus on content.",
+     "rel": [
+      "ex-what-role",
+      "ex-what-ethics"
+     ]
+    },
+    {
+     "id": "ex-who-first",
+     "layer": "who",
+     "type": "context",
+     "title": "First time working with education",
+     "summary": "You have not worked with students before.",
+     "body": "Start with \"What to expect\" and the readiness check. A short first project builds trust on both sides.",
+     "rel": [
+      "ex-what-expect",
+      "ex-what-ready"
+     ]
+    },
+    {
+     "id": "ex-what-expect",
+     "layer": "what",
+     "type": "activity",
+     "title": "Know what to expect",
+     "summary": "What working with education looks like.",
+     "body": "Students are learners, not consultants. You get fresh perspectives, research and prototypes; you give time, access and feedback.",
+     "topic": "getting-started",
+     "next": [
+      "ex-what-ready"
+     ],
+     "why": [
+      "ex-why-fresh"
+     ],
+     "how": [
+      "ex-how-expect"
+     ],
+     "when": [
+      "ex-when-cycle"
+     ]
+    },
+    {
+     "id": "ex-what-ready",
+     "layer": "what",
+     "type": "activity",
+     "title": "Check if you are ready",
+     "summary": "Check before you commit.",
+     "body": "Can you free a contact person for a few hours a week? Is the question still relevant in six months? Can students get access to people and data?",
+     "topic": "readiness",
+     "next": [
+      "ex-what-programme"
+     ],
+     "why": [
+      "ex-why-fresh"
+     ],
+     "how": [
+      "ex-how-ready"
+     ],
+     "when": [
+      "ex-when-cycle"
+     ]
+    },
+    {
+     "id": "ex-what-programme",
+     "layer": "what",
+     "type": "activity",
+     "title": "Find the right programme",
+     "summary": "Match your question to a programme and a course.",
+     "body": "Different programmes bring different expertise. A transdisciplinary question can also go to a minor or honours programme with mixed students.",
+     "topic": "find-partner",
+     "next": [
+      "ex-what-agree"
+     ],
+     "why": [
+      "c-why-reciprocity"
+     ],
+     "how": [
+      "ex-how-programme"
+     ],
+     "when": [
+      "ex-when-cycle"
+     ]
+    },
+    {
+     "id": "ex-what-agree",
+     "layer": "what",
+     "type": "activity",
+     "title": "Make agreements",
+     "summary": "The essentials of an agreement.",
+     "body": "Agree on time investment, what students deliver, who owns the results and how confidential information is handled.",
+     "topic": "agreements",
+     "next": [
+      "ex-what-brief"
+     ],
+     "why": [
+      "cc-why-expectations"
+     ],
+     "how": [
+      "ex-how-agree"
+     ],
+     "when": [
+      "ex-when-before"
+     ]
+    },
+    {
+     "id": "ex-what-brief",
+     "layer": "what",
+     "type": "activity",
+     "title": "Write a challenge brief",
+     "summary": "From problem to brief.",
+     "body": "Describe the problem, why it matters, who is affected, what has been tried and what a useful result would look like. Leave the solution open.",
+     "topic": "challenge",
+     "next": [
+      "ex-what-role",
+      "ex-what-ethics"
+     ],
+     "why": [
+      "ex-why-public",
+      "cc-why-wicked"
+     ],
+     "how": [
+      "ex-how-brief",
+      "c-how-cocreation"
+     ],
+     "when": [
+      "ex-when-before"
+     ]
+    },
+    {
+     "id": "ex-what-role",
+     "layer": "what",
+     "type": "activity",
+     "title": "Take your role during the project",
+     "summary": "How involved should you be?",
+     "body": "Be available at kick-off, mid-term and the final presentation, open doors to people and data, and answer questions within a few days.",
+     "topic": "roles",
+     "next": [
+      "ex-what-feedback"
+     ],
+     "why": [
+      "ex-why-coteacher"
+     ],
+     "how": [
+      "ex-how-role"
+     ],
+     "when": [
+      "ex-when-project"
+     ]
+    },
+    {
+     "id": "ex-what-ethics",
+     "layer": "what",
+     "type": "activity",
+     "title": "Or also: involve citizens responsibly",
+     "summary": "A branch for projects with residents and data.",
+     "body": "If students interview residents or use public data, agree on consent, privacy and how people hear back about the results.",
+     "topic": "ethics",
+     "next": [
+      "ex-what-feedback"
+     ],
+     "why": [
+      "cc-why-ethics"
+     ],
+     "how": [
+      "ex-how-citizens"
+     ],
+     "when": [
+      "ex-when-before"
+     ]
+    },
+    {
+     "id": "ex-what-feedback",
+     "layer": "what",
+     "type": "activity",
+     "title": "Give feedback to students",
+     "summary": "Feedback that helps learning.",
+     "body": "Tell students what is useful and why, and what they could not have known. The lecturer grades; your feedback makes the grade meaningful.",
+     "topic": "assessment",
+     "next": [
+      "ex-what-use"
+     ],
+     "why": [
+      "cc-why-feedback",
+      "ex-why-coteacher"
+     ],
+     "how": [
+      "ex-how-feedback"
+     ],
+     "when": [
+      "ex-when-project"
+     ]
+    },
+    {
+     "id": "ex-what-use",
+     "layer": "what",
+     "type": "activity",
+     "title": "Use the results",
+     "summary": "From report to action.",
+     "body": "Plan before the end who in your organisation receives the results and what decision they feed into.",
+     "topic": "impact-measure",
+     "next": [
+      "ex-what-touch"
+     ],
+     "why": [
+      "ex-why-public"
+     ],
+     "how": [
+      "ex-how-use"
+     ],
+     "when": [
+      "ex-when-after"
+     ]
+    },
+    {
+     "id": "ex-what-touch",
+     "layer": "what",
+     "type": "activity",
+     "title": "Keep in touch",
+     "summary": "Turn one project into a relationship.",
+     "body": "Share what happened with the results, and agree on a follow-up question for the next cohort.",
+     "topic": "sustain",
+     "why": [
+      "c-why-reciprocity"
+     ],
+     "how": [
+      "ex-how-touch",
+      "ex-how-workbook"
+     ],
+     "when": [
+      "ex-when-after"
+     ]
+    },
+    {
+     "id": "ex-when-cycle",
+     "layer": "when",
+     "type": "milestone",
+     "title": "A year ahead: policy and budget cycle",
+     "summary": "Get the question and staff time into your plans.",
+     "body": "Keep in mind: education plans six to nine months ahead, municipal budgets often a year. Make the first contact early.",
+     "next": [
+      "ex-when-before"
+     ]
+    },
+    {
+     "id": "ex-when-before",
+     "layer": "when",
+     "type": "milestone",
+     "title": "Before the project starts",
+     "summary": "Agreement, brief and access.",
+     "body": "Keep in mind: arrange access to people, locations and data before students start; it is the most common delay.",
+     "next": [
+      "ex-when-project"
+     ]
+    },
+    {
+     "id": "ex-when-project",
+     "layer": "when",
+     "type": "milestone",
+     "title": "During the project",
+     "summary": "Kick-off, mid-term, final presentation.",
+     "body": "Keep in mind: block the three dates in your diary at the start, and invite a colleague who will use the results.",
+     "next": [
+      "ex-when-after"
+     ]
+    },
+    {
+     "id": "ex-when-after",
+     "layer": "when",
+     "type": "milestone",
+     "title": "After the project",
+     "summary": "Use the results and look back together.",
+     "body": "Keep in mind: results lose value quickly if nobody owns them. Name an owner before the final presentation."
+    },
+    {
+     "id": "ex-why-fresh",
+     "layer": "why",
+     "type": "resource",
+     "title": "Fresh perspectives on public issues",
+     "summary": "A partner's view in five minutes.",
+     "body": "Students ask naive but sharp questions and are not bound by how things are usually done.",
+     "collection": "snippet",
+     "res": [
+      [
+       "https://connects-research.nl/learning-snippets/what-to-expect",
+       "Watch the snippet"
+      ]
+     ]
+    },
+    {
+     "id": "ex-why-public",
+     "layer": "why",
+     "type": "principle",
+     "title": "Public value",
+     "summary": "Results should serve the people affected, not only the organisation.",
+     "body": "Theory: public value (Moore) asks what citizens value, not only what is efficient. Involving residents makes results more legitimate and usable.",
+     "rel": [
+      "c-why-impact"
+     ]
+    },
+    {
+     "id": "ex-why-coteacher",
+     "layer": "why",
+     "type": "principle",
+     "title": "You are a co-teacher too",
+     "summary": "Partners shape what students learn.",
+     "body": "Your questions, feedback and stories show students how knowledge works in practice. That is why your role matters even when you do not grade."
+    },
+    {
+     "id": "ex-how-expect",
+     "layer": "how",
+     "type": "resource",
+     "title": "What to expect: a partner's view",
+     "summary": "Five-minute introduction.",
+     "body": "Tips: think of the project as an investment in fresh ideas and future colleagues, not as cheap labour.",
+     "collection": "snippet",
+     "topic": "getting-started",
+     "res": [
+      [
+       "https://connects-research.nl/learning-snippets/what-to-expect",
+       "Watch the snippet"
+      ]
+     ]
+    },
+    {
+     "id": "ex-how-ready",
+     "layer": "how",
+     "type": "method",
+     "title": "Partner readiness checklist",
+     "summary": "Check before you commit.",
+     "body": "Detailed steps:\n1. Name a contact person with 2 to 4 hours a week.\n2. Check the question will still matter in six months.\n3. Check access to people and data.\n4. Agree internally who uses the results.",
+     "collection": "checklist",
+     "topic": "readiness",
+     "res": [
+      [
+       "https://connects-research.nl/checklists/partner-readiness",
+       "Open the checklist"
+      ]
+     ]
+    },
+    {
+     "id": "ex-how-programme",
+     "layer": "how",
+     "type": "resource",
+     "title": "Finding the right programme",
+     "summary": "Match your question to a programme.",
+     "body": "Tool: the university's partner desk or science shop. Tip: describe the problem, not the discipline you think it needs.",
+     "collection": "resource",
+     "topic": "find-partner",
+     "res": [
+      [
+       "https://connects-research.nl/resources/finding-a-programme",
+       "Open the resource"
+      ]
+     ]
+    },
+    {
+     "id": "ex-how-agree",
+     "layer": "how",
+     "type": "method",
+     "title": "Partner agreement essentials",
+     "summary": "The essentials of an agreement.",
+     "body": "Detailed steps:\n1. Time investment and touch points.\n2. Deliverables.\n3. Ownership and publication.\n4. Confidentiality.",
+     "collection": "checklist",
+     "topic": "agreements",
+     "res": [
+      [
+       "https://connects-research.nl/checklists/partner-agreement",
+       "Open the checklist"
+      ]
+     ]
+    },
+    {
+     "id": "ex-how-brief",
+     "layer": "how",
+     "type": "method",
+     "title": "Writing a challenge brief",
+     "summary": "From problem to brief.",
+     "body": "Detailed steps:\n1. The problem in one paragraph.\n2. Who is affected and how.\n3. What has been tried.\n4. What a useful result looks like.\n5. Access you can offer.\nTip: one page is enough.",
+     "collection": "material",
+     "topic": "challenge",
+     "res": [
+      [
+       "https://connects-research.nl/learning-materials/challenge-brief",
+       "Open the module"
+      ]
+     ]
+    },
+    {
+     "id": "ex-how-role",
+     "layer": "how",
+     "type": "resource",
+     "title": "Your role during the project",
+     "summary": "How involved should you be?",
+     "body": "Tool: a simple calendar with the three touch points and a response time agreement (for example within three working days).",
+     "collection": "resource",
+     "topic": "roles",
+     "res": [
+      [
+       "https://connects-research.nl/resources/partner-role",
+       "Open the resource"
+      ]
+     ]
+    },
+    {
+     "id": "ex-how-citizens",
+     "layer": "how",
+     "type": "method",
+     "title": "Citizens, data and ethics checklist",
+     "summary": "Working with residents and data.",
+     "body": "Detailed steps:\n1. Inform participants and ask consent.\n2. Store data safely and briefly.\n3. Report back to the people involved.",
+     "collection": "checklist",
+     "topic": "ethics",
+     "res": [
+      [
+       "https://connects-research.nl/checklists/citizens-data",
+       "Open the checklist"
+      ]
+     ]
+    },
+    {
+     "id": "ex-how-feedback",
+     "layer": "how",
+     "type": "resource",
+     "title": "Giving feedback to students",
+     "summary": "Feedback that helps learning.",
+     "body": "Method: \"what works, what does not yet, what would make it usable for us\". Tip: be honest; students value it.",
+     "collection": "snippet",
+     "topic": "assessment",
+     "res": [
+      [
+       "https://connects-research.nl/learning-snippets/feedback",
+       "Watch the snippet"
+      ]
+     ]
+    },
+    {
+     "id": "ex-how-use",
+     "layer": "how",
+     "type": "resource",
+     "title": "Using the results",
+     "summary": "From report to action.",
+     "body": "Method: a short internal session after the final presentation to decide what to adopt, test or park.",
+     "collection": "resource",
+     "topic": "impact-measure",
+     "res": [
+      [
+       "https://connects-research.nl/resources/using-results",
+       "Open the resource"
+      ]
+     ]
+    },
+    {
+     "id": "ex-how-touch",
+     "layer": "how",
+     "type": "resource",
+     "title": "Keeping in touch",
+     "summary": "Turn one project into a relationship.",
+     "body": "Tips: share outcomes with the lecturer, attend the next kick-off, and propose a follow-up question.",
+     "collection": "snippet",
+     "topic": "sustain",
+     "res": [
+      [
+       "https://connects-research.nl/learning-snippets/keeping-in-touch",
+       "Watch the snippet"
+      ]
+     ]
+    },
+    {
+     "id": "ex-how-workbook",
+     "layer": "how",
+     "type": "document",
+     "title": "Partner workbook",
+     "summary": "Prepare your challenge step by step.",
+     "body": "Tool: worksheets for readiness, the brief and your role.",
+     "collection": "workbook",
+     "topic": "workbook",
+     "res": [
+      [
+       "https://connects-research.nl/workbook/external-stakeholder",
+       "Open the workbook"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "role-company-stakeholder",
+   "title": "Company stakeholder",
+   "summary": "You work for a company and want to bring a real business challenge to higher education.",
+   "body": "Bring a business challenge to higher education: from the business case and readiness, via IP and framing the challenge, to co-assessment, measuring value and a long-term partnership.",
+   "tags": [
+    "Partnerships",
+    "Innovation"
+   ],
+   "nodes": [
+    {
+     "id": "co-who-sme",
+     "layer": "who",
+     "type": "context",
+     "title": "Small or medium-sized company",
+     "summary": "Few people, quick decisions, limited time.",
+     "body": "Choose a question close to your daily business and keep the agreement light. A single contact person is usually enough.",
+     "rel": [
+      "co-what-ready",
+      "co-what-time"
+     ]
+    },
+    {
+     "id": "co-who-corporate",
+     "layer": "who",
+     "type": "context",
+     "title": "Large company",
+     "summary": "More capacity, more procedures (legal, IP, communications).",
+     "body": "Involve legal early on IP and confidentiality, and find an internal sponsor who will use the results.",
+     "rel": [
+      "co-what-ip",
+      "co-what-long"
+     ]
+    },
+    {
+     "id": "co-who-first",
+     "layer": "who",
+     "type": "context",
+     "title": "First collaboration with education",
+     "summary": "You have not worked with students before.",
+     "body": "Read the business case first and do a readiness check. Start with one project.",
+     "rel": [
+      "co-what-case",
+      "co-what-ready"
+     ]
+    },
+    {
+     "id": "co-what-case",
+     "layer": "what",
+     "type": "activity",
+     "title": "Make the business case",
+     "summary": "What's in it for a company?",
+     "body": "Fresh ideas, research capacity, talent scouting and a visible contribution to societal challenges. Be realistic: students learn while they work.",
+     "topic": "getting-started",
+     "next": [
+      "co-what-ready"
+     ],
+     "why": [
+      "co-why-value"
+     ],
+     "how": [
+      "co-how-case"
+     ],
+     "when": [
+      "co-when-plan"
+     ]
+    },
+    {
+     "id": "co-what-ready",
+     "layer": "what",
+     "type": "activity",
+     "title": "Check your team's readiness",
+     "summary": "Can your team support students?",
+     "body": "Check time, a contact person, access to data and whether the question is open enough for learning.",
+     "topic": "readiness",
+     "next": [
+      "co-what-match"
+     ],
+     "why": [
+      "co-why-value"
+     ],
+     "how": [
+      "co-how-ready"
+     ],
+     "when": [
+      "co-when-plan"
+     ]
+    },
+    {
+     "id": "co-what-match",
+     "layer": "what",
+     "type": "activity",
+     "title": "Find a programme",
+     "summary": "Which programme fits your question?",
+     "body": "Match the question to the expertise and level of a programme. Mixed-discipline minors suit broad, transdisciplinary questions.",
+     "topic": "find-partner",
+     "next": [
+      "co-what-ip"
+     ],
+     "why": [
+      "c-why-reciprocity"
+     ],
+     "how": [
+      "co-how-match"
+     ],
+     "when": [
+      "co-when-plan"
+     ]
+    },
+    {
+     "id": "co-what-ip",
+     "layer": "what",
+     "type": "activity",
+     "title": "Agree on IP and confidentiality",
+     "summary": "What to agree on ownership.",
+     "body": "Students usually own their work unless agreed otherwise. Agree on what you may use, what is confidential and what students may show in their portfolio.",
+     "topic": "agreements",
+     "next": [
+      "co-what-frame"
+     ],
+     "why": [
+      "cc-why-expectations"
+     ],
+     "how": [
+      "co-how-ip"
+     ],
+     "when": [
+      "co-when-before"
+     ]
+    },
+    {
+     "id": "co-what-frame",
+     "layer": "what",
+     "type": "activity",
+     "title": "Frame the business challenge",
+     "summary": "Frame a challenge that works for learning.",
+     "body": "Turn the business problem into an open question with context, constraints and success criteria. Avoid asking for a specific solution.",
+     "topic": "challenge",
+     "next": [
+      "co-what-time",
+      "co-what-responsible"
+     ],
+     "why": [
+      "cc-why-wicked",
+      "c-why-tdl"
+     ],
+     "how": [
+      "co-how-frame",
+      "c-how-cocreation"
+     ],
+     "when": [
+      "co-when-before"
+     ]
+    },
+    {
+     "id": "co-what-time",
+     "layer": "what",
+     "type": "activity",
+     "title": "Plan roles and time",
+     "summary": "How much time does it take?",
+     "body": "Typically 2 to 4 hours a week for a contact person, plus the kick-off, mid-term and final presentation.",
+     "topic": "roles",
+     "next": [
+      "co-what-coassess"
+     ],
+     "why": [
+      "ex-why-coteacher"
+     ],
+     "how": [
+      "co-how-time"
+     ],
+     "when": [
+      "co-when-project"
+     ]
+    },
+    {
+     "id": "co-what-responsible",
+     "layer": "what",
+     "type": "activity",
+     "title": "Or also: innovate responsibly",
+     "summary": "A branch for challenges with ethical or societal side effects.",
+     "body": "Ask students to look at side effects for users, workers and the environment. It makes the result stronger and the learning richer.",
+     "topic": "ethics",
+     "next": [
+      "co-what-coassess"
+     ],
+     "why": [
+      "co-why-rri"
+     ],
+     "how": [
+      "co-how-rri"
+     ],
+     "when": [
+      "co-when-before"
+     ]
+    },
+    {
+     "id": "co-what-coassess",
+     "layer": "what",
+     "type": "activity",
+     "title": "Co-assess and give feedback",
+     "summary": "Your role in assessment.",
+     "body": "Give feedback on relevance and feasibility; the examiner grades learning. Use the rubric so your feedback lands.",
+     "topic": "assessment",
+     "next": [
+      "co-what-value"
+     ],
+     "why": [
+      "cc-why-feedback"
+     ],
+     "how": [
+      "co-how-coassess"
+     ],
+     "when": [
+      "co-when-project"
+     ]
+    },
+    {
+     "id": "co-what-value",
+     "layer": "what",
+     "type": "activity",
+     "title": "Measure value",
+     "summary": "Track what the collaboration delivers.",
+     "body": "Note ideas adopted, insights gained, recruitment contacts and staff learning. Share it with the programme.",
+     "topic": "impact-measure",
+     "next": [
+      "co-what-long"
+     ],
+     "why": [
+      "co-why-value"
+     ],
+     "how": [
+      "co-how-value"
+     ],
+     "when": [
+      "co-when-after"
+     ]
+    },
+    {
+     "id": "co-what-long",
+     "layer": "what",
+     "type": "activity",
+     "title": "Build a long-term partnership",
+     "summary": "Beyond a single project.",
+     "body": "Repeat with a follow-up question, consider a framework agreement and offer guest lectures or internships.",
+     "topic": "sustain",
+     "why": [
+      "c-why-reciprocity"
+     ],
+     "how": [
+      "co-how-long",
+      "co-how-workbook"
+     ],
+     "when": [
+      "co-when-after"
+     ]
+    },
+    {
+     "id": "co-when-plan",
+     "layer": "when",
+     "type": "milestone",
+     "title": "Two quarters ahead",
+     "summary": "Business planning and matching.",
+     "body": "Keep in mind: link the project to a business priority so it survives a busy quarter.",
+     "next": [
+      "co-when-before"
+     ]
+    },
+    {
+     "id": "co-when-before",
+     "layer": "when",
+     "type": "milestone",
+     "title": "Before the project",
+     "summary": "IP, framing and the kick-off.",
+     "body": "Keep in mind: legal review of agreements can take weeks in large companies.",
+     "next": [
+      "co-when-project"
+     ]
+    },
+    {
+     "id": "co-when-project",
+     "layer": "when",
+     "type": "milestone",
+     "title": "During the project",
+     "summary": "Touch points and feedback.",
+     "body": "Keep in mind: quick answers keep students moving; agree a response time.",
+     "next": [
+      "co-when-after"
+     ]
+    },
+    {
+     "id": "co-when-after",
+     "layer": "when",
+     "type": "milestone",
+     "title": "After the project",
+     "summary": "Value, follow-up and relationship.",
+     "body": "Keep in mind: decide within a month what you will do with the results."
+    },
+    {
+     "id": "co-why-value",
+     "layer": "why",
+     "type": "resource",
+     "title": "The business case for collaborating",
+     "summary": "What's in it for a company?",
+     "body": "Fresh perspectives, early access to talent and a credible contribution to societal challenges (shared value: Porter and Kramer).",
+     "collection": "snippet",
+     "res": [
+      [
+       "https://connects-research.nl/learning-snippets/business-case",
+       "Watch the snippet"
+      ]
+     ]
+    },
+    {
+     "id": "co-why-rri",
+     "layer": "why",
+     "type": "principle",
+     "title": "Responsible research and innovation",
+     "summary": "Anticipate, reflect, include and respond.",
+     "body": "Theory (Stilgoe, Owen and Macnaghten): responsible innovation asks innovators to anticipate impacts, reflect on values, include stakeholders and respond to what they learn.",
+     "tags": [
+      "Ethics and privacy"
+     ]
+    },
+    {
+     "id": "co-how-case",
+     "layer": "how",
+     "type": "resource",
+     "title": "The business case snippet",
+     "summary": "Five-minute introduction.",
+     "body": "Tips: name one internal beneficiary of the results and one learning goal for your own staff.",
+     "collection": "snippet",
+     "topic": "getting-started",
+     "res": [
+      [
+       "https://connects-research.nl/learning-snippets/business-case",
+       "Watch the snippet"
+      ]
+     ]
+    },
+    {
+     "id": "co-how-ready",
+     "layer": "how",
+     "type": "method",
+     "title": "Company readiness check",
+     "summary": "Can your team support students?",
+     "body": "Detailed steps:\n1. Contact person with time.\n2. Access to data and people.\n3. An open question.\n4. An internal owner of results.",
+     "collection": "checklist",
+     "topic": "readiness",
+     "res": [
+      [
+       "https://connects-research.nl/checklists/company-readiness",
+       "Open the checklist"
+      ]
+     ]
+    },
+    {
+     "id": "co-how-match",
+     "layer": "how",
+     "type": "resource",
+     "title": "Finding a programme",
+     "summary": "Which programme fits your question?",
+     "body": "Tool: university business desks and matching platforms. Tip: ask for a mixed-discipline team for broad questions.",
+     "collection": "resource",
+     "topic": "find-partner",
+     "res": [
+      [
+       "https://connects-research.nl/resources/company-matching",
+       "Open the resource"
+      ]
+     ]
+    },
+    {
+     "id": "co-how-ip",
+     "layer": "how",
+     "type": "method",
+     "title": "IP and confidentiality checklist",
+     "summary": "What to agree on ownership.",
+     "body": "Detailed steps:\n1. Ownership of results.\n2. Licence to use.\n3. Confidential information and NDAs.\n4. What students may show in their portfolio.",
+     "collection": "checklist",
+     "topic": "agreements",
+     "res": [
+      [
+       "https://connects-research.nl/checklists/ip-confidentiality",
+       "Open the checklist"
+      ]
+     ]
+    },
+    {
+     "id": "co-how-frame",
+     "layer": "how",
+     "type": "method",
+     "title": "Framing the business challenge",
+     "summary": "Module on challenge framing.",
+     "body": "Method: \"How might we…\" question, context, constraints, success criteria. Tip: test the frame with a student.",
+     "collection": "material",
+     "topic": "challenge",
+     "res": [
+      [
+       "https://connects-research.nl/learning-materials/business-challenge",
+       "Open the module"
+      ]
+     ]
+    },
+    {
+     "id": "co-how-time",
+     "layer": "how",
+     "type": "resource",
+     "title": "Roles and time investment",
+     "summary": "How much time does it take?",
+     "body": "Tool: a time plan per phase. Typical total: 30 to 50 hours for a semester project.",
+     "collection": "resource",
+     "topic": "roles",
+     "res": [
+      [
+       "https://connects-research.nl/resources/company-roles",
+       "Open the resource"
+      ]
+     ]
+    },
+    {
+     "id": "co-how-rri",
+     "layer": "how",
+     "type": "resource",
+     "title": "Responsible innovation snippet",
+     "summary": "Ethics in company challenges.",
+     "body": "Method: a short side-effects canvas (users, workers, environment, society).",
+     "collection": "snippet",
+     "topic": "ethics",
+     "res": [
+      [
+       "https://connects-research.nl/learning-snippets/responsible-innovation",
+       "Watch the snippet"
+      ]
+     ]
+    },
+    {
+     "id": "co-how-coassess",
+     "layer": "how",
+     "type": "resource",
+     "title": "Feedback and co-assessment",
+     "summary": "Your role in assessment.",
+     "body": "Tool: the course rubric with a \"relevance for practice\" section you fill in as advice.",
+     "collection": "resource",
+     "topic": "assessment",
+     "res": [
+      [
+       "https://connects-research.nl/resources/co-assessment",
+       "Open the resource"
+      ]
+     ]
+    },
+    {
+     "id": "co-how-value",
+     "layer": "how",
+     "type": "method",
+     "title": "Measuring value",
+     "summary": "Track what the collaboration delivers.",
+     "body": "Method: a one-page value log updated at each touch point.",
+     "collection": "material",
+     "topic": "impact-measure",
+     "res": [
+      [
+       "https://connects-research.nl/learning-materials/measuring-value",
+       "Open the module"
+      ]
+     ]
+    },
+    {
+     "id": "co-how-long",
+     "layer": "how",
+     "type": "resource",
+     "title": "Long-term partnership",
+     "summary": "Beyond a single project.",
+     "body": "Tips: a yearly review with the programme, a framework agreement, guest lectures and internships.",
+     "collection": "resource",
+     "topic": "sustain",
+     "res": [
+      [
+       "https://connects-research.nl/resources/long-term-partnership",
+       "Open the resource"
+      ]
+     ]
+    },
+    {
+     "id": "co-how-workbook",
+     "layer": "how",
+     "type": "document",
+     "title": "Company workbook",
+     "summary": "Prepare your collaboration.",
+     "body": "Tool: worksheets for the business case, framing and time plan.",
+     "collection": "workbook",
+     "topic": "workbook",
+     "res": [
+      [
+       "https://connects-research.nl/workbook/company",
+       "Open the workbook"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "role-ngo",
+   "title": "NGO",
+   "summary": "You work for a non-profit and want students to contribute to your mission in a meaningful way.",
+   "body": "Let students contribute to your mission: check your capacity, find a programme, protect your values, write a challenge, protect the people you serve and make results useful.",
+   "tags": [
+    "Partnerships"
+   ],
+   "nodes": [
+    {
+     "id": "ngo-who-small",
+     "layer": "who",
+     "type": "context",
+     "title": "Small, volunteer-run NGO",
+     "summary": "Few paid staff, strong mission.",
+     "body": "Capacity is your main constraint. Ask the programme to handle logistics, and keep the question focused.",
+     "rel": [
+      "ngo-what-capacity",
+      "ngo-what-roles"
+     ]
+    },
+    {
+     "id": "ngo-who-large",
+     "layer": "who",
+     "type": "context",
+     "title": "Professional NGO",
+     "summary": "Staff, procedures and partners of your own.",
+     "body": "You can host larger projects and longer relationships. Link the project to your strategy.",
+     "rel": [
+      "ngo-what-impact",
+      "ngo-what-lasting"
+     ]
+    },
+    {
+     "id": "ngo-what-stories",
+     "layer": "what",
+     "type": "activity",
+     "title": "Learn from other NGOs",
+     "summary": "Is collaboration right for you?",
+     "body": "Hear what other NGOs gained and what they would do differently.",
+     "topic": "getting-started",
+     "next": [
+      "ngo-what-capacity"
+     ],
+     "why": [
+      "ngo-why-mission"
+     ],
+     "how": [
+      "ngo-how-stories"
+     ],
+     "when": [
+      "ngo-when-ahead"
+     ]
+    },
+    {
+     "id": "ngo-what-capacity",
+     "layer": "what",
+     "type": "activity",
+     "title": "Check your capacity",
+     "summary": "Can you support a student team?",
+     "body": "Who guides the students, how many hours, and can they meet the people you serve safely?",
+     "topic": "readiness",
+     "next": [
+      "ngo-what-find"
+     ],
+     "why": [
+      "ngo-why-mission"
+     ],
+     "how": [
+      "ngo-how-capacity"
+     ],
+     "when": [
+      "ngo-when-ahead"
+     ]
+    },
+    {
+     "id": "ngo-what-find",
+     "layer": "what",
+     "type": "activity",
+     "title": "Find a programme",
+     "summary": "Where to start.",
+     "body": "Science shops and community service-learning programmes are good starting points for NGOs.",
+     "topic": "find-partner",
+     "next": [
+      "ngo-what-values"
+     ],
+     "why": [
+      "c-why-reciprocity"
+     ],
+     "how": [
+      "ngo-how-find"
+     ],
+     "when": [
+      "ngo-when-ahead"
+     ]
+    },
+    {
+     "id": "ngo-what-values",
+     "layer": "what",
+     "type": "activity",
+     "title": "Agree on terms that protect your mission",
+     "summary": "Agreements and values.",
+     "body": "Agree on how students represent you, what they publish and how your beneficiaries are treated.",
+     "topic": "agreements",
+     "next": [
+      "ngo-what-challenge"
+     ],
+     "why": [
+      "cc-why-expectations"
+     ],
+     "how": [
+      "ngo-how-values"
+     ],
+     "when": [
+      "ngo-when-before"
+     ]
+    },
+    {
+     "id": "ngo-what-challenge",
+     "layer": "what",
+     "type": "activity",
+     "title": "Write a challenge that serves your mission",
+     "summary": "A question that serves your mission.",
+     "body": "Choose a question where student work makes a real difference, and describe who benefits.",
+     "topic": "challenge",
+     "next": [
+      "ngo-what-roles",
+      "ngo-what-vulnerable"
+     ],
+     "why": [
+      "ngo-why-mission",
+      "c-why-tdl"
+     ],
+     "how": [
+      "ngo-how-challenge",
+      "c-how-cocreation"
+     ],
+     "when": [
+      "ngo-when-before"
+     ]
+    },
+    {
+     "id": "ngo-what-roles",
+     "layer": "what",
+     "type": "activity",
+     "title": "Arrange roles and supervision",
+     "summary": "Who guides the students?",
+     "body": "One contact person for content, the lecturer for process. Agree on how students contact your beneficiaries.",
+     "topic": "roles",
+     "next": [
+      "ngo-what-feedback"
+     ],
+     "why": [
+      "ex-why-coteacher"
+     ],
+     "how": [
+      "ngo-how-roles"
+     ],
+     "when": [
+      "ngo-when-project"
+     ]
+    },
+    {
+     "id": "ngo-what-vulnerable",
+     "layer": "what",
+     "type": "activity",
+     "title": "Or also: protect vulnerable groups",
+     "summary": "A branch for work with vulnerable people.",
+     "body": "Agree on consent, safeguarding and how people are informed about results.",
+     "topic": "ethics",
+     "next": [
+      "ngo-what-feedback"
+     ],
+     "why": [
+      "cc-why-ethics"
+     ],
+     "how": [
+      "ngo-how-vulnerable"
+     ],
+     "when": [
+      "ngo-when-before"
+     ]
+    },
+    {
+     "id": "ngo-what-feedback",
+     "layer": "what",
+     "type": "activity",
+     "title": "Give feedback to students",
+     "summary": "Helping students learn.",
+     "body": "Share how their work fits your mission and the people you serve.",
+     "topic": "assessment",
+     "next": [
+      "ngo-what-impact"
+     ],
+     "why": [
+      "cc-why-feedback"
+     ],
+     "how": [
+      "ngo-how-feedback"
+     ],
+     "when": [
+      "ngo-when-project"
+     ]
+    },
+    {
+     "id": "ngo-what-impact",
+     "layer": "what",
+     "type": "activity",
+     "title": "Show social impact",
+     "summary": "Show what changed.",
+     "body": "Collect what the results changed for your beneficiaries and your organisation.",
+     "topic": "impact-measure",
+     "next": [
+      "ngo-what-evaluate"
+     ],
+     "why": [
+      "c-why-impact"
+     ],
+     "how": [
+      "ngo-how-impact"
+     ],
+     "when": [
+      "ngo-when-after"
+     ]
+    },
+    {
+     "id": "ngo-what-evaluate",
+     "layer": "what",
+     "type": "activity",
+     "title": "Evaluate together",
+     "summary": "Look back with the programme.",
+     "body": "A short joint evaluation makes the next project better for both sides.",
+     "topic": "evaluation",
+     "next": [
+      "ngo-what-lasting"
+     ],
+     "why": [
+      "c-why-ci"
+     ],
+     "how": [
+      "ngo-how-evaluate"
+     ],
+     "when": [
+      "ngo-when-after"
+     ]
+    },
+    {
+     "id": "ngo-what-lasting",
+     "layer": "what",
+     "type": "activity",
+     "title": "Build a lasting relationship",
+     "summary": "From project to partnership.",
+     "body": "Agree on a follow-up question and keep the lecturer informed about your plans.",
+     "topic": "sustain",
+     "why": [
+      "c-why-reciprocity"
+     ],
+     "how": [
+      "ngo-how-lasting",
+      "ngo-how-workbook"
+     ],
+     "when": [
+      "ngo-when-after"
+     ]
+    },
+    {
+     "id": "ngo-when-ahead",
+     "layer": "when",
+     "type": "milestone",
+     "title": "Six months ahead",
+     "summary": "Capacity, programme and timing.",
+     "body": "Keep in mind: align with your own campaign or funding calendar.",
+     "next": [
+      "ngo-when-before"
+     ]
+    },
+    {
+     "id": "ngo-when-before",
+     "layer": "when",
+     "type": "milestone",
+     "title": "Before the project",
+     "summary": "Terms, challenge and safeguarding.",
+     "body": "Keep in mind: brief volunteers and beneficiaries before students arrive.",
+     "next": [
+      "ngo-when-project"
+     ]
+    },
+    {
+     "id": "ngo-when-project",
+     "layer": "when",
+     "type": "milestone",
+     "title": "During the project",
+     "summary": "Supervision and feedback.",
+     "body": "Keep in mind: protect the time of your contact person; projects tend to grow.",
+     "next": [
+      "ngo-when-after"
+     ]
+    },
+    {
+     "id": "ngo-when-after",
+     "layer": "when",
+     "type": "milestone",
+     "title": "After the project",
+     "summary": "Impact, evaluation and follow-up.",
+     "body": "Keep in mind: tell the people you serve what came of it."
+    },
+    {
+     "id": "ngo-why-mission",
+     "layer": "why",
+     "type": "resource",
+     "title": "Stories from NGOs",
+     "summary": "What other NGOs learned.",
+     "body": "Students bring capacity and new skills; the NGO brings meaning and real stakes. Both learn about the mission.",
+     "collection": "snippet",
+     "res": [
+      [
+       "https://connects-research.nl/learning-snippets/ngo-stories",
+       "Watch the snippet"
+      ]
+     ]
+    },
+    {
+     "id": "ngo-how-stories",
+     "layer": "how",
+     "type": "resource",
+     "title": "NGO stories snippet",
+     "summary": "Five-minute introduction.",
+     "body": "Tip: talk to another NGO that hosted students before you commit.",
+     "collection": "snippet",
+     "topic": "getting-started",
+     "res": [
+      [
+       "https://connects-research.nl/learning-snippets/ngo-stories",
+       "Watch the snippet"
+      ]
+     ]
+    },
+    {
+     "id": "ngo-how-capacity",
+     "layer": "how",
+     "type": "method",
+     "title": "Capacity check",
+     "summary": "Can you support a student team?",
+     "body": "Detailed steps:\n1. Name a contact person.\n2. Estimate hours per week.\n3. Check safe access to beneficiaries.\n4. Decide who uses the results.",
+     "collection": "checklist",
+     "topic": "readiness",
+     "res": [
+      [
+       "https://connects-research.nl/checklists/ngo-capacity",
+       "Open the checklist"
+      ]
+     ]
+    },
+    {
+     "id": "ngo-how-find",
+     "layer": "how",
+     "type": "resource",
+     "title": "Finding a programme",
+     "summary": "Where to start.",
+     "body": "Tool: science shops, service-learning offices and community engagement desks.",
+     "collection": "resource",
+     "topic": "find-partner",
+     "res": [
+      [
+       "https://connects-research.nl/resources/ngo-finding",
+       "Open the resource"
+      ]
+     ]
+    },
+    {
+     "id": "ngo-how-values",
+     "layer": "how",
+     "type": "method",
+     "title": "Agreements and values checklist",
+     "summary": "Protect your mission.",
+     "body": "Detailed steps:\n1. How students represent you.\n2. Publication and use of your name.\n3. Treatment of beneficiaries.\n4. Ownership of results.",
+     "collection": "checklist",
+     "topic": "agreements",
+     "res": [
+      [
+       "https://connects-research.nl/checklists/ngo-agreement",
+       "Open the checklist"
+      ]
+     ]
+    },
+    {
+     "id": "ngo-how-challenge",
+     "layer": "how",
+     "type": "method",
+     "title": "Writing a challenge (NGO module)",
+     "summary": "Module for NGOs.",
+     "body": "Method: mission, problem, people affected, useful result. Tip: include a beneficiary voice in the brief.",
+     "collection": "material",
+     "topic": "challenge",
+     "res": [
+      [
+       "https://connects-research.nl/learning-materials/ngo-challenge",
+       "Open the module"
+      ]
+     ]
+    },
+    {
+     "id": "ngo-how-roles",
+     "layer": "how",
+     "type": "resource",
+     "title": "Roles and supervision",
+     "summary": "Who guides the students?",
+     "body": "Tool: a role chart with contact person, lecturer and student team lead.",
+     "collection": "resource",
+     "topic": "roles",
+     "res": [
+      [
+       "https://connects-research.nl/resources/ngo-roles",
+       "Open the resource"
+      ]
+     ]
+    },
+    {
+     "id": "ngo-how-vulnerable",
+     "layer": "how",
+     "type": "method",
+     "title": "Vulnerable groups and ethics checklist",
+     "summary": "Protect the people you serve.",
+     "body": "Detailed steps:\n1. Informed consent in plain language.\n2. Safeguarding contact.\n3. No contact without a staff member when needed.\n4. Report back.",
+     "collection": "checklist",
+     "topic": "ethics",
+     "res": [
+      [
+       "https://connects-research.nl/checklists/vulnerable-groups",
+       "Open the checklist"
+      ]
+     ]
+    },
+    {
+     "id": "ngo-how-feedback",
+     "layer": "how",
+     "type": "resource",
+     "title": "Feedback to students",
+     "summary": "Helping students learn.",
+     "body": "Method: connect feedback to your mission and the people you serve.",
+     "collection": "snippet",
+     "topic": "assessment",
+     "res": [
+      [
+       "https://connects-research.nl/learning-snippets/ngo-feedback",
+       "Watch the snippet"
+      ]
+     ]
+    },
+    {
+     "id": "ngo-how-impact",
+     "layer": "how",
+     "type": "resource",
+     "title": "Social impact",
+     "summary": "Show what changed.",
+     "body": "Method: before and after stories plus two or three simple indicators.",
+     "collection": "resource",
+     "topic": "impact-measure",
+     "res": [
+      [
+       "https://connects-research.nl/resources/social-impact",
+       "Open the resource"
+      ]
+     ]
+    },
+    {
+     "id": "ngo-how-evaluate",
+     "layer": "how",
+     "type": "resource",
+     "title": "Evaluating together",
+     "summary": "Look back with the programme.",
+     "body": "Method: a 30-minute joint \"start, stop, continue\".",
+     "collection": "resource",
+     "topic": "evaluation",
+     "res": [
+      [
+       "https://connects-research.nl/resources/ngo-evaluation",
+       "Open the resource"
+      ]
+     ]
+    },
+    {
+     "id": "ngo-how-lasting",
+     "layer": "how",
+     "type": "resource",
+     "title": "Building a lasting relationship",
+     "summary": "From project to partnership.",
+     "body": "Tips: a yearly question list for the programme and an invitation to students for your events.",
+     "collection": "snippet",
+     "topic": "sustain",
+     "res": [
+      [
+       "https://connects-research.nl/learning-snippets/lasting-relationship",
+       "Watch the snippet"
+      ]
+     ]
+    },
+    {
+     "id": "ngo-how-workbook",
+     "layer": "how",
+     "type": "document",
+     "title": "NGO workbook",
+     "summary": "Prepare your project.",
+     "body": "Tool: worksheets for capacity, the challenge and safeguarding.",
+     "collection": "workbook",
+     "topic": "workbook",
+     "res": [
+      [
+       "https://connects-research.nl/workbook/ngo",
+       "Open the workbook"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "role-teacher",
+   "title": "Teacher",
+   "summary": "Teaches and coaches student teams day to day.",
+   "body": "Coach students through an open challenge with a partner.",
+   "tags": [
+    "Teaching"
+   ],
+   "nodes": [
+    {
+     "id": "te-who",
+     "layer": "who",
+     "type": "context",
+     "title": "Subject teacher new to coaching",
+     "summary": "You know your discipline; coaching open projects is new.",
+     "body": "Shift from giving answers to asking questions. Your expertise is still needed, at the right moment.",
+     "rel": [
+      "te-what-1"
+     ]
+    },
+    {
+     "id": "te-what-1",
+     "layer": "what",
+     "type": "activity",
+     "title": "Prepare to coach open projects",
+     "summary": "Learn the coaching role before the course.",
+     "body": "Read the challenge, meet the partner, and plan how you will support teams without steering.",
+     "next": [
+      "te-what-2"
+     ],
+     "why": [
+      "te-why"
+     ],
+     "how": [
+      "te-how"
+     ],
+     "when": [
+      "te-when"
+     ]
+    },
+    {
+     "id": "te-what-2",
+     "layer": "what",
+     "type": "activity",
+     "title": "Coach student teams",
+     "summary": "Weekly coaching on process and content.",
+     "body": "Ask open questions, help teams plan, and bring in your discipline when teams get stuck.",
+     "next": [
+      "te-what-3"
+     ],
+     "why": [
+      "te-why"
+     ],
+     "how": [
+      "te-how"
+     ],
+     "when": [
+      "te-when"
+     ]
+    },
+    {
+     "id": "te-what-3",
+     "layer": "what",
+     "type": "activity",
+     "title": "Collect evidence for assessment",
+     "summary": "Observe process, not only product.",
+     "body": "Keep short notes on collaboration and stakeholder involvement for the final assessment.",
+     "next": [],
+     "why": [
+      "te-why"
+     ],
+     "how": [
+      "te-how"
+     ],
+     "when": [
+      "te-when"
+     ]
+    },
+    {
+     "id": "te-when",
+     "layer": "when",
+     "type": "milestone",
+     "title": "Every week of the course",
+     "summary": "Fixed coaching moments.",
+     "body": "Keep in mind: short weekly check-ins prevent big problems at the end."
+    },
+    {
+     "id": "te-why",
+     "layer": "why",
+     "type": "principle",
+     "title": "Coaching for self-regulated learning",
+     "summary": "Students learn most when they own the problem.",
+     "body": "Theory: self-determination theory (Deci and Ryan): autonomy, competence and relatedness drive motivation."
+    },
+    {
+     "id": "te-how",
+     "layer": "how",
+     "type": "method",
+     "title": "Coaching question cards",
+     "summary": "Ready-made questions for each project phase.",
+     "body": "Detailed steps:\n1. Orientation: what do you know, what not?\n2. Planning: what is the next step?\n3. Reflection: what did you learn about working with the partner?"
+    }
+   ]
+  },
+  {
+   "id": "role-student",
+   "title": "Student",
+   "summary": "Works on the real-world challenge and learns from it.",
+   "body": "Work on a real challenge with a partner and learn from it.",
+   "tags": [],
+   "nodes": [
+    {
+     "id": "st-who",
+     "layer": "who",
+     "type": "context",
+     "title": "Student in a challenge-based course",
+     "summary": "You will work in a team for a real partner.",
+     "body": "You will meet people outside the university, deal with an open problem and reflect on your role.",
+     "rel": [
+      "st-what-1"
+     ]
+    },
+    {
+     "id": "st-what-1",
+     "layer": "what",
+     "type": "activity",
+     "title": "Understand the challenge and the partner",
+     "summary": "Map the problem and the people involved.",
+     "body": "Ask the partner why the problem matters and who is affected.",
+     "next": [
+      "st-what-2"
+     ],
+     "why": [
+      "st-why"
+     ],
+     "how": [
+      "st-how"
+     ],
+     "when": [
+      "st-when"
+     ]
+    },
+    {
+     "id": "st-what-2",
+     "layer": "what",
+     "type": "activity",
+     "title": "Work as a transdisciplinary team",
+     "summary": "Combine disciplines and perspectives.",
+     "body": "Agree on roles, use each other's strengths and include the voice of people affected.",
+     "next": [
+      "st-what-3"
+     ],
+     "why": [
+      "st-why"
+     ],
+     "how": [
+      "st-how"
+     ],
+     "when": [
+      "st-when"
+     ]
+    },
+    {
+     "id": "st-what-3",
+     "layer": "what",
+     "type": "activity",
+     "title": "Present and reflect",
+     "summary": "Deliver something usable and learn from it.",
+     "body": "Present to the partner, ask for feedback and reflect on what you learned.",
+     "next": [],
+     "why": [
+      "st-why"
+     ],
+     "how": [
+      "st-how"
+     ],
+     "when": [
+      "st-when"
+     ]
+    },
+    {
+     "id": "st-when",
+     "layer": "when",
+     "type": "milestone",
+     "title": "From kick-off to final presentation",
+     "summary": "The course weeks.",
+     "body": "Keep in mind: contact the partner early; they are busy."
+    },
+    {
+     "id": "st-why",
+     "layer": "why",
+     "type": "principle",
+     "title": "Reflective practice",
+     "summary": "You learn from experience by reflecting on it.",
+     "body": "Theory: Kolb's learning cycle and Schön's reflective practitioner."
+    },
+    {
+     "id": "st-how",
+     "layer": "how",
+     "type": "method",
+     "title": "Team charter template",
+     "summary": "Agree how your team works.",
+     "body": "Detailed steps:\n1. Goals.\n2. Roles.\n3. Communication.\n4. How you solve conflicts."
+    }
+   ]
+  },
+  {
+   "id": "role-support-staff",
+   "title": "Educational support staff",
+   "summary": "Helps with educational technology, didactics and logistics.",
+   "body": "Support lecturers and partners with tools, didactics and logistics.",
+   "tags": [],
+   "nodes": [
+    {
+     "id": "ss-who",
+     "layer": "who",
+     "type": "context",
+     "title": "Educational advisor or technologist",
+     "summary": "You support lecturers rather than teach yourself.",
+     "body": "Your work is to make collaboration easy: tools, templates and good advice.",
+     "rel": [
+      "ss-what-1"
+     ]
+    },
+    {
+     "id": "ss-what-1",
+     "layer": "what",
+     "type": "activity",
+     "title": "Set up collaboration tools",
+     "summary": "Shared spaces for students and partners.",
+     "body": "Arrange a shared workspace partners can join without a university account.",
+     "next": [
+      "ss-what-2"
+     ],
+     "why": [
+      "ss-why"
+     ],
+     "how": [
+      "ss-how"
+     ],
+     "when": [
+      "ss-when"
+     ]
+    },
+    {
+     "id": "ss-what-2",
+     "layer": "what",
+     "type": "activity",
+     "title": "Advise on course design",
+     "summary": "Help align outcomes, activities and assessment.",
+     "body": "Review the course design with the coordinator before it starts.",
+     "next": [],
+     "why": [
+      "ss-why"
+     ],
+     "how": [
+      "ss-how"
+     ],
+     "when": [
+      "ss-when"
+     ]
+    },
+    {
+     "id": "ss-when",
+     "layer": "when",
+     "type": "milestone",
+     "title": "Before the course starts",
+     "summary": "Tools and design review.",
+     "body": "Keep in mind: guest accounts for partners can take weeks."
+    },
+    {
+     "id": "ss-why",
+     "layer": "why",
+     "type": "principle",
+     "title": "Lower the threshold",
+     "summary": "Every hurdle removed is time gained for learning.",
+     "body": "Small practical barriers (accounts, rooms, contracts) cost lecturers more energy than the teaching itself."
+    },
+    {
+     "id": "ss-how",
+     "layer": "how",
+     "type": "method",
+     "title": "Partner onboarding kit",
+     "summary": "A short package for new partners.",
+     "body": "Detailed steps:\n1. Welcome letter.\n2. Calendar of touch points.\n3. Access to the workspace.\n4. Contact list."
+    }
+   ]
+  },
+  {
+   "id": "role-qa-officer",
+   "title": "Quality assurance officer",
+   "summary": "Keeps an eye on the quality of education and its evaluation.",
+   "body": "Make collaboration visible in quality assurance.",
+   "tags": [
+    "Assessment"
+   ],
+   "nodes": [
+    {
+     "id": "qa-who",
+     "layer": "who",
+     "type": "context",
+     "title": "QA officer at programme or faculty level",
+     "summary": "You run evaluations and prepare accreditations.",
+     "body": "Partner feedback is evidence too: add it to the cycle.",
+     "rel": [
+      "qa-what-1"
+     ]
+    },
+    {
+     "id": "qa-what-1",
+     "layer": "what",
+     "type": "activity",
+     "title": "Add partner feedback to evaluations",
+     "summary": "Three questions for every partner.",
+     "body": "Ask partners about usefulness, communication and what to improve.",
+     "next": [
+      "qa-what-2"
+     ],
+     "why": [
+      "qa-why"
+     ],
+     "how": [
+      "qa-how"
+     ],
+     "when": [
+      "qa-when"
+     ]
+    },
+    {
+     "id": "qa-what-2",
+     "layer": "what",
+     "type": "activity",
+     "title": "Report on collaboration yearly",
+     "summary": "A paragraph in the programme report.",
+     "body": "Summarise partners, projects and lessons learned.",
+     "next": [],
+     "why": [
+      "qa-why"
+     ],
+     "how": [
+      "qa-how"
+     ],
+     "when": [
+      "qa-when"
+     ]
+    },
+    {
+     "id": "qa-when",
+     "layer": "when",
+     "type": "milestone",
+     "title": "Yearly evaluation cycle",
+     "summary": "Evaluations and the annual report.",
+     "body": "Keep in mind: collect evidence during the year."
+    },
+    {
+     "id": "qa-why",
+     "layer": "why",
+     "type": "principle",
+     "title": "Quality culture",
+     "summary": "Quality grows when people own it.",
+     "body": "Evaluation should help teams improve, not only satisfy external reviewers."
+    },
+    {
+     "id": "qa-how",
+     "layer": "how",
+     "type": "method",
+     "title": "Partner feedback form",
+     "summary": "Three short questions.",
+     "body": "Detailed steps:\n1. Was the result useful?\n2. How was the communication?\n3. What should change?"
+    }
+   ]
+  },
+  {
+   "id": "role-curriculum-designer",
+   "title": "Curriculum designer",
+   "summary": "Designs learning lines and how courses fit together.",
+   "body": "Design learning lines in which collaboration with society grows over the years.",
+   "tags": [
+    "Curriculum Design"
+   ],
+   "nodes": [
+    {
+     "id": "cd-who",
+     "layer": "who",
+     "type": "context",
+     "title": "Designer of programmes and learning lines",
+     "summary": "You look across courses and years.",
+     "body": "Your lens: how do students build collaboration competences step by step?",
+     "rel": [
+      "cd-what-1"
+     ]
+    },
+    {
+     "id": "cd-what-1",
+     "layer": "what",
+     "type": "activity",
+     "title": "Map collaboration across the curriculum",
+     "summary": "Where does it happen, at what level?",
+     "body": "Make a year-by-year map of courses with partners.",
+     "next": [
+      "cd-what-2"
+     ],
+     "why": [
+      "cd-why"
+     ],
+     "how": [
+      "cd-how"
+     ],
+     "when": [
+      "cd-when"
+     ]
+    },
+    {
+     "id": "cd-what-2",
+     "layer": "what",
+     "type": "activity",
+     "title": "Design the transdisciplinary capstone",
+     "summary": "The final, most open project.",
+     "body": "Mix disciplines and stakeholders, and give students ownership of the problem.",
+     "next": [],
+     "why": [
+      "cd-why"
+     ],
+     "how": [
+      "cd-how"
+     ],
+     "when": [
+      "cd-when"
+     ]
+    },
+    {
+     "id": "cd-when",
+     "layer": "when",
+     "type": "milestone",
+     "title": "During curriculum revision",
+     "summary": "Usually every few years.",
+     "body": "Keep in mind: involve partners in the revision, not only staff."
+    },
+    {
+     "id": "cd-why",
+     "layer": "why",
+     "type": "principle",
+     "title": "Curriculum coherence",
+     "summary": "Courses should build on each other.",
+     "body": "Theory: spiral curriculum (Bruner): revisit ideas at increasing complexity."
+    },
+    {
+     "id": "cd-how",
+     "layer": "how",
+     "type": "method",
+     "title": "Curriculum mapping template",
+     "summary": "A grid of years, courses and competences.",
+     "body": "Detailed steps:\n1. List competences.\n2. Map courses.\n3. Mark levels.\n4. Find gaps."
+    }
+   ]
+  },
+  {
+   "id": "role-management",
+   "title": "Management",
+   "summary": "Sets direction, budget and policy for the programmes.",
+   "body": "Create the conditions: time, money and policy for collaboration with society.",
+   "tags": [],
+   "nodes": [
+    {
+     "id": "mg-who",
+     "layer": "who",
+     "type": "context",
+     "title": "Dean, director or board member",
+     "summary": "You decide on budgets and priorities.",
+     "body": "Collaboration needs structural time and a few central services to grow.",
+     "rel": [
+      "mg-what-1"
+     ]
+    },
+    {
+     "id": "mg-what-1",
+     "layer": "what",
+     "type": "activity",
+     "title": "Make collaboration a strategic priority",
+     "summary": "Put it in plans and budgets.",
+     "body": "Name collaboration with society in the strategy and reserve budget for it.",
+     "next": [
+      "mg-what-2"
+     ],
+     "why": [
+      "mg-why"
+     ],
+     "how": [
+      "mg-how"
+     ],
+     "when": [
+      "mg-when"
+     ]
+    },
+    {
+     "id": "mg-what-2",
+     "layer": "what",
+     "type": "activity",
+     "title": "Fund central support",
+     "summary": "Liaison, contracts, ethics and tools.",
+     "body": "A small central team saves every programme time.",
+     "next": [],
+     "why": [
+      "mg-why"
+     ],
+     "how": [
+      "mg-how"
+     ],
+     "when": [
+      "mg-when"
+     ]
+    },
+    {
+     "id": "mg-when",
+     "layer": "when",
+     "type": "milestone",
+     "title": "Yearly planning and budget cycle",
+     "summary": "Strategic plans and budgets.",
+     "body": "Keep in mind: decisions now shape what programmes can do next year."
+    },
+    {
+     "id": "mg-why",
+     "layer": "why",
+     "type": "principle",
+     "title": "Conditions for change",
+     "summary": "Change sticks when structures support it.",
+     "body": "Theory: Kotter's change model and institutional theory: embed new practice in structures."
+    },
+    {
+     "id": "mg-how",
+     "layer": "how",
+     "type": "method",
+     "title": "Policy checklist for collaboration",
+     "summary": "What the institution should arrange.",
+     "body": "Detailed steps:\n1. Strategy.\n2. Budget and hours.\n3. Central support.\n4. Recognition for staff."
+    }
+   ]
+  },
+  {
+   "id": "role-researcher",
+   "title": "Educational researcher",
+   "summary": "Studies what works in challenge-based and transdisciplinary education.",
+   "body": "Study and improve transdisciplinary education together with practice.",
+   "tags": [
+    "Innovation"
+   ],
+   "nodes": [
+    {
+     "id": "rs-who",
+     "layer": "who",
+     "type": "context",
+     "title": "Researcher in education",
+     "summary": "You study learning and educational configurations.",
+     "body": "CONNECTS is research with practice: design principles are tested in real courses.",
+     "rel": [
+      "rs-what-1"
+     ]
+    },
+    {
+     "id": "rs-what-1",
+     "layer": "what",
+     "type": "activity",
+     "title": "Co-design with practice",
+     "summary": "Work with lecturers and partners on real courses.",
+     "body": "Design-based research: develop and test principles in cycles.",
+     "next": [
+      "rs-what-2"
+     ],
+     "why": [
+      "rs-why"
+     ],
+     "how": [
+      "rs-how"
+     ],
+     "when": [
+      "rs-when"
+     ]
+    },
+    {
+     "id": "rs-what-2",
+     "layer": "what",
+     "type": "activity",
+     "title": "Share design principles",
+     "summary": "Make findings usable.",
+     "body": "Translate results into principles, examples and tools on this platform.",
+     "next": [],
+     "why": [
+      "rs-why"
+     ],
+     "how": [
+      "rs-how"
+     ],
+     "when": [
+      "rs-when"
+     ]
+    },
+    {
+     "id": "rs-when",
+     "layer": "when",
+     "type": "milestone",
+     "title": "Across several course cycles",
+     "summary": "Research follows the rhythm of teaching.",
+     "body": "Keep in mind: plan data collection with the course calendar."
+    },
+    {
+     "id": "rs-why",
+     "layer": "why",
+     "type": "principle",
+     "title": "Design-based research",
+     "summary": "Improve practice and theory at the same time.",
+     "body": "Theory: design-based research (McKenney and Reeves) iterates between design, enactment and analysis."
+    },
+    {
+     "id": "rs-how",
+     "layer": "how",
+     "type": "method",
+     "title": "Research participation guide",
+     "summary": "How courses can take part.",
+     "body": "Detailed steps:\n1. Contact the research team.\n2. Agree on data and consent.\n3. Join the design sessions."
+    }
+   ]
+  }
+ ],
+ "links": [
+  [
+   "role-course-coordinator",
+   "cc-what-ready",
+   "responsible"
+  ],
+  [
+   "role-program-director",
+   "pd-what-vision",
+   "responsible"
+  ],
+  [
+   "role-external-stakeholder",
+   "ex-what-expect",
+   "responsible"
+  ],
+  [
+   "role-company-stakeholder",
+   "co-what-case",
+   "responsible"
+  ],
+  [
+   "role-ngo",
+   "ngo-what-stories",
+   "responsible"
+  ],
+  [
+   "cc-what-challenge",
+   "co-what-frame",
+   "collaborates"
+  ],
+  [
+   "cc-what-challenge",
+   "ex-what-brief",
+   "collaborates"
+  ],
+  [
+   "cc-what-challenge",
+   "ngo-what-challenge",
+   "collaborates"
+  ],
+  [
+   "cc-what-agree",
+   "co-what-ip",
+   "collaborates"
+  ],
+  [
+   "cc-what-agree",
+   "ex-what-agree",
+   "collaborates"
+  ],
+  [
+   "cc-what-agree",
+   "ngo-what-values",
+   "collaborates"
+  ],
+  [
+   "cc-what-partner",
+   "co-what-match",
+   "related"
+  ],
+  [
+   "cc-what-partner",
+   "ex-what-programme",
+   "related"
+  ],
+  [
+   "cc-what-partner",
+   "ngo-what-find",
+   "related"
+  ],
+  [
+   "cc-what-network",
+   "pd-what-portfolio",
+   "uses"
+  ],
+  [
+   "cc-what-assess",
+   "co-what-coassess",
+   "collaborates"
+  ],
+  [
+   "cc-what-assess",
+   "ex-what-feedback",
+   "collaborates"
+  ],
+  [
+   "cc-what-assess",
+   "ngo-what-feedback",
+   "collaborates"
+  ],
+  [
+   "cc-what-roles",
+   "te-what-2",
+   "collaborates"
+  ],
+  [
+   "cc-what-roles",
+   "st-what-2",
+   "related"
+  ],
+  [
+   "cc-what-run",
+   "te-what-2",
+   "related"
+  ],
+  [
+   "cc-what-evaluate",
+   "qa-what-1",
+   "related"
+  ],
+  [
+   "cc-what-goals",
+   "ss-what-2",
+   "related"
+  ],
+  [
+   "pd-what-qa",
+   "c-what-progassess",
+   "part"
+  ],
+  [
+   "qa-what-2",
+   "c-what-progassess",
+   "part"
+  ],
+  [
+   "pd-what-line",
+   "cd-what-1",
+   "collaborates"
+  ],
+  [
+   "pd-what-framework",
+   "co-what-long",
+   "collaborates"
+  ],
+  [
+   "pd-what-staff",
+   "te-what-1",
+   "related"
+  ],
+  [
+   "pd-what-vision",
+   "mg-what-1",
+   "related"
+  ],
+  [
+   "ex-what-touch",
+   "ngo-what-lasting",
+   "related"
+  ],
+  [
+   "st-what-1",
+   "ex-what-brief",
+   "related"
+  ],
+  [
+   "rs-what-1",
+   "c-why-tdl",
+   "related"
+  ],
+  [
+   "role-qa-officer",
+   "role-program-director",
+   "collaborates"
+  ],
+  [
+   "role-curriculum-designer",
+   "role-program-director",
+   "collaborates"
+  ],
+  [
+   "role-program-director",
+   "role-management",
+   "reports"
+  ],
+  [
+   "role-course-coordinator",
+   "role-program-director",
+   "reports"
+  ],
+  [
+   "role-teacher",
+   "role-course-coordinator",
+   "collaborates"
+  ],
+  [
+   "role-support-staff",
+   "role-course-coordinator",
+   "collaborates"
+  ],
+  [
+   "role-external-stakeholder",
+   "c-why-impact",
+   "purpose"
+  ],
+  [
+   "role-company-stakeholder",
+   "c-why-impact",
+   "purpose"
+  ],
+  [
+   "role-ngo",
+   "c-why-impact",
+   "purpose"
+  ]
+ ],
+ "paths": [
+  {
+   "id": "tde-course",
+   "title": "Redesign my course to be transdisciplinary (TDE)",
+   "summary": "From a regular course to one where students, disciplines and society work on a real challenge together.",
+   "stops": [
+    {
+     "node": "core",
+     "text": "Transdisciplinary education (TDE) brings students, several disciplines and people from society together on a problem nobody owns alone. This path walks you through redesigning one course."
+    },
+    {
+     "node": "c-why-tdl",
+     "text": "Start with the why. TDE includes non-academic knowledge in defining the problem, not only in testing the solution."
+    },
+    {
+     "node": "cc-who-expert",
+     "text": "This path assumes you have some experience with partners. New to it? The first steps of the course coordinator journey help you prepare."
+    },
+    {
+     "node": "cc-what-goals",
+     "text": "Step 1: decide which learning outcomes the transdisciplinary challenge serves, such as perspective-taking and dealing with uncertainty."
+    },
+    {
+     "node": "cc-why-alignment",
+     "text": "Keep outcomes, activities and assessment aligned, or students will optimise for the old assessment."
+    },
+    {
+     "node": "cd-what-2",
+     "text": "Look at the curriculum: where does this course sit in the learning line, and is it the transdisciplinary capstone?"
+    },
+    {
+     "node": "cc-what-network",
+     "text": "Step 2: find partners. A programme portfolio or living lab gives you partners who know how education works."
+    },
+    {
+     "node": "c-who-society",
+     "text": "TDE goes beyond the partner organisation: who lives with the problem, and how will their knowledge enter the course?"
+    },
+    {
+     "node": "cc-what-challenge",
+     "text": "Step 3: co-formulate the challenge with the partner. This is where the course coordinator, company, municipality and NGO planets meet."
+    },
+    {
+     "node": "co-what-frame",
+     "text": "The company sees the same step from its side: framing a business challenge that works for learning."
+    },
+    {
+     "node": "c-how-cocreation",
+     "text": "Use a co-creation workshop so all parties shape the question together."
+    },
+    {
+     "node": "cc-what-roles",
+     "text": "Step 4: agree on roles. Teachers become coaches, partners become co-teachers."
+    },
+    {
+     "node": "te-what-2",
+     "text": "Prepare teachers for coaching mixed-discipline teams rather than lecturing."
+    },
+    {
+     "node": "cc-what-assess",
+     "text": "Step 5: assess process, collaboration and reflection, not only the product."
+    },
+    {
+     "node": "cc-how-rubric",
+     "text": "A rubric with criteria for product, process and reflection makes this fair and transparent."
+    },
+    {
+     "node": "cc-what-evaluate",
+     "text": "Step 6: evaluate with students and partners and feed the lessons into the next run."
+    },
+    {
+     "node": "c-why-ci",
+     "text": "That closes the loop: every run makes the next one better. You have walked the whole redesign."
+    }
+   ]
+  },
+  {
+   "id": "first-collab",
+   "title": "Start my first collaboration with a partner",
+   "summary": "For course coordinators who have never worked with an external partner.",
+   "stops": [
+    {
+     "node": "role-course-coordinator",
+     "text": "This path follows the course coordinator planet from the very start."
+    },
+    {
+     "node": "cc-who-beginner",
+     "text": "First time? Start small: one partner, one clear question."
+    },
+    {
+     "node": "cc-what-ready",
+     "text": "Check if your course is ready with ten questions."
+    },
+    {
+     "node": "cc-how-readiness",
+     "text": "The readiness checklist gives you the questions."
+    },
+    {
+     "node": "cc-what-partner",
+     "text": "Find a partner through networks you already have."
+    },
+    {
+     "node": "c-why-reciprocity",
+     "text": "Make sure the collaboration gives value to everyone."
+    },
+    {
+     "node": "cc-what-agree",
+     "text": "Put the essentials on paper."
+    },
+    {
+     "node": "cc-when-before",
+     "text": "Timing matters: start 6 to 9 months ahead."
+    },
+    {
+     "node": "cc-what-run",
+     "text": "Run the course with three fixed touch points."
+    },
+    {
+     "node": "cc-how-engaged",
+     "text": "Small habits keep partners engaged, and coming back."
+    }
+   ]
+  },
+  {
+   "id": "business-challenge",
+   "title": "Bring a business challenge to students",
+   "summary": "For companies preparing their first project with higher education.",
+   "stops": [
+    {
+     "node": "role-company-stakeholder",
+     "text": "This path follows the company planet."
+    },
+    {
+     "node": "co-what-case",
+     "text": "Start with the business case: what is in it for you?"
+    },
+    {
+     "node": "co-what-ready",
+     "text": "Check your team can support students."
+    },
+    {
+     "node": "co-what-match",
+     "text": "Find a programme that fits your question."
+    },
+    {
+     "node": "co-what-ip",
+     "text": "Agree on IP and confidentiality early."
+    },
+    {
+     "node": "co-what-frame",
+     "text": "Frame the challenge so it works for learning. The course coordinator does the same step on their planet."
+    },
+    {
+     "node": "cc-what-challenge",
+     "text": "Here is the education side of the same step."
+    },
+    {
+     "node": "co-what-coassess",
+     "text": "Give feedback on relevance; the examiner grades learning."
+    },
+    {
+     "node": "co-what-long",
+     "text": "Turn one project into a long-term partnership."
+    }
+   ]
+  },
+  {
+   "id": "structural",
+   "title": "Make collaboration structural in my programme",
+   "summary": "For programme directors who want collaboration beyond single courses.",
+   "stops": [
+    {
+     "node": "role-program-director",
+     "text": "This path follows the programme director planet."
+    },
+    {
+     "node": "pd-what-vision",
+     "text": "Build a shared vision with staff, students and partners."
+    },
+    {
+     "node": "pd-what-scan",
+     "text": "Scan where the programme stands."
+    },
+    {
+     "node": "pd-what-line",
+     "text": "Design a learning line across the years."
+    },
+    {
+     "node": "pd-why-learnline",
+     "text": "Why: complex competences grow with practice and decreasing support."
+    },
+    {
+     "node": "pd-what-staff",
+     "text": "Support and train staff."
+    },
+    {
+     "node": "pd-what-framework",
+     "text": "Set up framework agreements with key partners."
+    },
+    {
+     "node": "pd-what-qa",
+     "text": "Embed it in quality assurance."
+    },
+    {
+     "node": "c-what-progassess",
+     "text": "Programme assessment brings it all together every year."
+    }
+   ]
+  },
+  {
+   "id": "mission",
+   "title": "Let students contribute to our mission (NGO or public body)",
+   "summary": "For NGOs, municipalities and community groups.",
+   "stops": [
+    {
+     "node": "role-ngo",
+     "text": "This path combines the NGO and external stakeholder planets."
+    },
+    {
+     "node": "ngo-what-capacity",
+     "text": "Check your capacity first."
+    },
+    {
+     "node": "ex-what-programme",
+     "text": "Find the right programme for your question."
+    },
+    {
+     "node": "ngo-what-values",
+     "text": "Agree on terms that protect your mission."
+    },
+    {
+     "node": "ex-what-brief",
+     "text": "Write a challenge brief."
+    },
+    {
+     "node": "ngo-what-vulnerable",
+     "text": "Protect the people you serve."
+    },
+    {
+     "node": "ex-what-use",
+     "text": "Plan how you will use the results."
+    },
+    {
+     "node": "ngo-what-lasting",
+     "text": "Build a lasting relationship."
+    }
+   ]
+  }
+ ]
+}

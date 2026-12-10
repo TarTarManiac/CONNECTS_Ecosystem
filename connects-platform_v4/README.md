@@ -1,0 +1,179 @@
+# CONNECTS ecosystem
+
+One shared, zoomable map of everyone and everything involved in challenge-based education with partners. Roles, activities, purposes, methods and cycles sit on five orbits (WHO, WHAT, WHY, HOW, WHEN) around the CONNECTS centre. Visitors can explore everything; people who make a profile can pin, vote and contribute; administrators edit the map directly, without a separate admin screen.
+
+---
+
+## 1. Run it on your own computer (step by step)
+
+You need **PHP 7.4 or newer**. The only PHP extension it needs is **SQLite** (`pdo_sqlite`). It does **not** need `mbstring` or `fileinfo`.
+
+### Windows
+
+1. **Get PHP** (skip if you already have it): go to <https://windows.php.net/download>, download the **VS16 x64 Non Thread Safe** zip of the newest version, and unzip it to `C:\php`.
+2. **Switch on SQLite** (one time only):
+   1. In `C:\php`, copy the file `php.ini-development` and rename the copy to `php.ini`.
+   2. Open `php.ini` with Notepad. Use Ctrl+F to find each of these three lines and delete the `;` at the start of each:
+      ```
+      ;extension_dir = "ext"
+      ;extension=pdo_sqlite
+      ;extension=sqlite3
+      ```
+      (On some versions the first line reads `; extension_dir = "ext"` with a space; remove the `;` there too.)
+   3. Save and close Notepad.
+3. **Unzip** `connects-platform.zip` somewhere easy, for example `C:\connects-platform`.
+4. **Start the site**: open the folder in File Explorer, click in the address bar, type `cmd` and press Enter. A black window opens in that folder. Type:
+   ```
+   C:\php\php.exe -S localhost:8000
+   ```
+   and press Enter. Leave this window open while you use the site.
+5. **Open** <http://localhost:8000> in your browser.
+
+To stop the site, click the black window and press Ctrl+C.
+
+### Mac
+
+1. **Get PHP** (skip if `php -v` already works in Terminal): install Homebrew from <https://brew.sh>, then run `brew install php`. SQLite is already switched on.
+2. **Unzip** `connects-platform.zip`, for example into your Documents folder.
+3. **Start the site**: open Terminal, type `cd ` (with a space), drag the `connects-platform` folder onto the Terminal window, press Enter, then run:
+   ```
+   php -S localhost:8000
+   ```
+4. **Open** <http://localhost:8000> in your browser. Stop with Ctrl+C.
+
+### Check it works
+
+- You see the dark map with five coloured orbits and the CONNECTS ecosystem in the middle.
+- If the page says *"PHP is missing the pdo_sqlite extension"*, step 2 for Windows was not saved; check `php.ini` again and restart the command. Running `php -m` lists the switched-on extensions; `pdo_sqlite` must be in the list.
+
+### Become the first administrator
+
+1. Click **Make CONNECTS yours** (top right) and fill in the 5 steps (name, email, role, experience, interests).
+2. The profile panel on the right now says **No administrator yet**. On your own computer the setup code is filled in for you; click **Become admin**. (On a live site, the code is in the file `storage/setup-code.txt`; open it with your host's file manager.)
+3. Switch on **Edit mode** in the top bar.
+
+On your own computer no emails are sent: when you sign in again later with **Sign in**, the sign-in link is shown on screen instead.
+
+---
+
+## 2. What is in the folder
+
+```
+index.html, style.css, app.js   the website: the map, panels, search, profile and editing
+storage/seed-journeys.json       the starting content for the planets, journeys and goal paths
+api.php                          the server part: accounts, the map data, votes, uploads, history
+admin/index.html                 only a note that editing has moved onto the map
+storage/                         the database, uploaded documents and the starting content (never public)
+.htaccess                        Apache rules that keep storage/ private and set security headers
+```
+
+The first time it runs, `api.php` creates `storage/connects.sqlite` and fills it from your old content: the last version published in the old admin area if `storage/connects.sqlite` already existed, otherwise `storage/seed-content.json`. Old admin accounts keep working: sign in with the old username and tick **I have a password**.
+
+**Upgrading from the previous version.** Copy the new files over the old ones and keep `storage/`. On first load `api.php` upgrades the database: it adds the planet structure and loads the new journeys from `storage/seed-journeys.json`. If nobody had edited, voted or contributed yet, the old starting content is replaced by the new one. If people had, everything they made is kept, each item is put on the planet of its first audience role, and the new content is added next to it.
+
+---
+
+## 3. How the map works
+
+**A planetary system.** The CONNECTS ecosystem is the sun in the middle. Every stakeholder role (course coordinator, program director, external stakeholder, company, NGO, teacher, student, …) is its own planet around it. Each planet has its own five orbits, one per W, from the inside out: WHO (who you are: type of institution, experience), WHAT (the pathway, step by step, with forks where you choose a route), WHEN (when to do each step and what to keep in mind), WHY (why the step matters, with the theory behind it) and HOW (tools, methods, tips and detailed steps). The sun has the same five orbits for what everyone shares. Administrators can rename or reorder the layers under **Layers and labels**.
+
+**Zooming in.** Zoomed out you see the whole system. Zoom towards a planet and its orbits and bubbles open up; at that point lines to the other planets it works with appear, with a signpost per planet that you can click to fly there.
+
+**The journey.** Tap a planet (or any bubble on it) and the map zooms into that planet and shows only the planet, with a pass icon on its face. Tap the pass (or **Start the journey**) and you go through the layers in order: WHO → WHAT (choose a step; steps marked **Meets** connect to other stakeholders) → WHEN → WHY → HOW. Choose **Immersive** to be guided one screen at a time with a progress bar, or **Self-explore** to keep the layers beside the map and jump around. Escape or the × brings you back.
+
+**Goal paths.** **Goal paths** (top bar, and in the left panel) are ready-made routes for a goal, such as *Redesign my course to be transdisciplinary (TDE)*. They play like a slideshow: the map flies from stop to stop, a progress bar shows where you are, and arrow keys move back and forth. Administrators edit or add paths under **Goal paths** in the admin tools.
+
+**The tour.** The **?** button starts a short tour of every way to find information: the planets, the journey, goal paths, search, Guide me, the filters, the list view and your profile.
+
+**Adding.** In edit mode a new node is placed exactly where you clicked (or next to its parent) and stays there; the map does not move.
+
+**Reading the map**
+
+| You see | It means |
+|---|---|
+| Ring and colour | The item's main layer |
+| Small coloured dots on the edge | The other layers it also belongs to |
+| Icon inside | The kind of item (role, activity, method, document, milestone, …) |
+| Size and brightness | Relevance from votes (0.6× to 1.8× size, 35% to 100% opacity); admins can override |
+| Soft glow | High value, or (with **For you**) matches your role and interests |
+| Solid outline | Official |
+| Dashed outline | Community contribution |
+| Dotted amber outline | Community contribution awaiting review |
+| Small sparkle | New (first 30 days) |
+| Grey and faint | Archived (hidden unless **Archived** is switched on, bottom right) |
+
+**Moving around.** Scroll or pinch to zoom, drag to move, click to open, right-click for more options. Zoomed out you see each orbit with a count; zooming in shows more names. **Recentre** and the list of recently visited items (top left) always bring you back. The **list view** button (bottom right) shows the same content as a plain list for keyboards and screen readers. On the map itself, Tab moves between items by relevance, arrow keys follow relationships and Enter opens.
+
+**Search.** Press `/` or click the search bar. It forgives typos ("assesment" finds "assessment"), groups results (roles, processes, concepts, documents, resources, relationships, community), previews each result on the map with the arrow keys, and flies to it with Enter. **Show all on the map** lights up every match. The filter icon narrows by layer, type, source, lifecycle and "only my role and interests". **Guide me** opens the question-and-answer guide.
+
+**Official and Community.** The switch at the top shows only the official map, or the official map plus community contributions. Community content never changes official content: suggestions are stored next to it until an administrator decides.
+
+---
+
+## 4. What each kind of person can do
+
+| | Visitor | Member (has a profile) | Administrator |
+|---|---|---|---|
+| Explore, search, open documents, guide | ✓ | ✓ | ✓ |
+| Official / Community switch | ✓ | ✓ | ✓ |
+| "For you" highlighting, pins, collections, saved views | | ✓ | ✓ |
+| Vote "Still relevant" / "Outdated" (once per item) | | ✓ | ✓ plus relevance override |
+| Add items, relationships and links to the Community layer | | ✓ | ✓ |
+| Suggest an improvement, flag as outdated | | ✓ | ✓ |
+| Edit, move or delete own contributions until reviewed | | ✓ | ✓ |
+| Edit, move, archive, merge, delete official content | | | ✓ |
+| Review queue, people and admins, documents, history, recycle bin, labels, guide questions | | | ✓ |
+
+All of this is checked by the server, not only hidden in the browser.
+
+**Members** use **Contribute** in the top bar to move and edit their own items. **Administrators** use **Edit mode**: the map gets an amber frame, you can drag items to place them, drag from the small **+** next to an item to draw a relationship, double-click empty space to add an item, and right-click for Add child, Add relationship, Move to layer, Duplicate, Copy/Paste, Merge into…, Archive and Delete. Every field saves when you leave it; **Undo** (or Ctrl+Z, and Ctrl+Shift+Z to redo) takes changes back. Deleted items stay in the **Recycle bin** for 30 days. When two admins open the same item, the second one sees it read-only until the first one leaves.
+
+**Administration** lives in your profile panel (click your initials, top right): Review queue, People and admins, Documents, History, Recycle bin, Layers and labels (layers, node types, relationship types, interest tags, default collections, texts), Guide questions and Download backup.
+
+**Relevance.** Every item starts at 50. Votes move it, recent votes count more (a vote loses half its weight after a year), fewer than 10 votes are pulled towards 50, and visits add a small boost. Lifecycle follows automatically (New for 30 days, High value above 75 with 10+ votes, Declining below 30 or with no visits for a year), unless an admin sets it.
+
+---
+
+## 5. Putting it online
+
+1. Upload the whole folder (including `.htaccess` and `storage/`) with FTP or your host's file manager. Any host with **PHP 7.4+ and SQLite** works; there is no database server to set up.
+2. Make sure the web server can write to `storage/` and `storage/uploads/` (permissions 755 or 775 if needed).
+3. Use **HTTPS** (most hosts offer a free certificate).
+4. Change `MAIL_FROM` at the top of `api.php` to an address on your own domain. Sign-in links are sent with PHP's built-in mail function; many cheap hosts deliver such mail to spam, so test it, and ask your host about proper mail delivery (or a service such as Postmark or Brevo) before inviting many people.
+5. Open the site, make your profile and become the administrator with the code from `storage/setup-code.txt` (see section 1).
+
+**Apache** (most shared hosts): the included `.htaccess` files keep `storage/` private.
+
+**nginx**: add this to the site configuration:
+
+```nginx
+location ^~ /storage/ { deny all; return 404; }
+location ~ /\.  { deny all; }
+location ~ \.(md|sqlite|json)$ { deny all; }
+client_max_body_size 30m;
+```
+
+**Upload size**: documents can be up to 25 MB. If large uploads fail, ask the host for `upload_max_filesize = 25M` and `post_max_size = 30M`.
+
+The built-in `php -S` server ignores `.htaccess`, so only use it on your own computer.
+
+---
+
+## 6. Privacy and security in short
+
+- Name, email, role and interests are personal data. Sign-up asks for consent, emails are never shown to other people, and everyone can **Download my data** and **Delete my profile** from their profile panel. Decide which organisation is the data controller and publish a privacy notice before going live.
+- Sign-in is by emailed link (no password needed). Optional passwords are stored as one-way hashes. Sessions use HttpOnly cookies; every change needs a CSRF token; sign-in attempts are limited per IP address; votes (200 a day) and contributions (150 a day) are limited per person.
+- New members must confirm their email before contributing on a live site (on your own computer this is skipped).
+- Uploads are limited to an allow-list of document types, checked against the file's real contents, renamed, stored outside public reach and served only through `api.php`. Only admins upload files; members add web links.
+- All text from members is shown as plain text, never as HTML. Links must start with `https://`, `http://` or `mailto:`.
+
+## 7. Backups
+
+Copy the `storage/` folder: it holds the database (map, people, votes, history) and all uploaded documents. Administrators can also click **Download backup** in their profile panel for a readable copy of the map.
+
+## 8. Not built yet (planned in the proposal)
+
+- **GPU (WebGL) drawing and automatic clustering** for 5,000+ items. The map is drawn on a regular HTML canvas, which is smooth at today's ~100 items and fine up to a few thousand. Zoomed out it shows orbit counts and only the most relevant names.
+- **Sign-in through the institution (SURFconext / Microsoft)**: only email links and passwords for now.
+- **Curator role** (approve one layer only), **"What's new" email digests**, usage analytics, live co-editing with multiple cursors.
+- Restoring the whole site to an older version in one click: each change can be undone from History, and the recycle bin keeps deleted items for 30 days.

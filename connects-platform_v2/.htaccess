@@ -1,0 +1,17 @@
+Options -Indexes
+DirectoryIndex index.html
+
+# Block the storage folder, hidden files and docs that are not part of the site
+RedirectMatch 404 ^/(.*/)?storage(/|$)
+RedirectMatch 404 /\.(?!well-known)
+<FilesMatch "\.(md|sqlite|sqlite-wal|sqlite-shm|json)$">
+  <IfModule mod_authz_core.c>
+    Require all denied
+  </IfModule>
+</FilesMatch>
+
+<IfModule mod_headers.c>
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set Referrer-Policy "same-origin"
+  Header always set X-Frame-Options "SAMEORIGIN"
+</IfModule>
